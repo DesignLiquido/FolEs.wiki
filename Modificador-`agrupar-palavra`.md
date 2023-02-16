@@ -1,4 +1,4 @@
-A propriedade FolEs `agrupar-palavra` define se as quebras de linha aparecem sempre que o texto transbordaria de sua caixa de conteúdo.
+O modificador FolEs `agrupar-palavra` define se as quebras de linha aparecem sempre que o texto transbordaria de sua caixa de conteúdo.
 
 # Sintaxe
 
