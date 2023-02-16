@@ -3,6 +3,11 @@ O modificador FolEs `ajustar-objeto` especifica como o conteúdo de um elemento 
 # Sintaxe
 
 ```foles
+ajustar-objeto: preencher
+ajustar-objeto: contém
+ajustar-objeto: cobrir
+ajustar-objeto: nenhum
+ajustar-objeto: diminuir-escala
 ```
 
 # Tradução para CSS
