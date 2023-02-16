@@ -16,4 +16,4 @@ agrupar-palavra: desarmar;
 
 # Tradução para CSS
 
-`agrupar-palavra` é traduzida para [`word-break`](https://developer.mozilla.org/pt-BR/docs/Web/CSS/word-break).
+`agrupar-palavra` é traduzido para [`word-break`](https://developer.mozilla.org/pt-BR/docs/Web/CSS/word-break).
