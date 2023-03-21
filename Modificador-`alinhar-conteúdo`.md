@@ -4,7 +4,7 @@ O modificador FolEs `alinhar-conteúdo` define a distribuição entre e ao redor
 
 ```foles
 /* Alinhamento posicional básico */
-/* alinhar-conteúdo não toma valores à esquerda e à direita */
+/* O modificador não aceita os valores 'esquerda' e 'direita' */
 alinhar-conteúdo: centro;      /* Empacota itens no centro */
 alinhar-conteúdo: início;      /* Empacota itens no começo */
 alinhar-conteúdo: fim;         /* Empacota itens no final */
