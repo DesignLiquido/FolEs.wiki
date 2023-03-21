@@ -40,6 +40,7 @@ alinhar-conteúdo: inseguro centro;
 alinhar-conteúdo: herdar;
 alinhar-conteúdo: inicial;
 alinhar-conteúdo: reverter;
+alinhar-conteúdo: reverter-camada;
 alinhar-conteúdo: desarmar;
 ```
 
