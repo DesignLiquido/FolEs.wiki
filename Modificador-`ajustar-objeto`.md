@@ -5,6 +5,7 @@ O modificador FolEs `ajustar-objeto` especifica como o conteúdo de um elemento 
 ```foles
 /* Valores específicos */
 ajustar-objeto: preencher
+ajustar-objeto: contem
 ajustar-objeto: contém
 ajustar-objeto: cobrir
 ajustar-objeto: nenhum
