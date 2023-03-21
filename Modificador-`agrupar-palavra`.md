@@ -11,6 +11,8 @@ agrupar-palavra: manter-tudo;
 /* Valores globais */
 agrupar-palavra: herdar;
 agrupar-palavra: inicial;
+agrupar-palavra: reverter;
+agrupar-palavra: reverter-camada;
 agrupar-palavra: desarmar;
 ```
 
