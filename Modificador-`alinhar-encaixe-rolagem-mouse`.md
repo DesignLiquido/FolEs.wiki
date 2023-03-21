@@ -5,12 +5,12 @@ Os dois valores especificam o alinhamento de encaixe no eixo do bloco e no eixo 
 # Sintaxe
 
 ```foles
-/* Keyword values */
+/* Valores específicos */
 alinhar-encaixe-rolagem-mouse: nenhum;
 alinhar-encaixe-rolagem-mouse: inicio fim; /* quando dois valores definidos, sendo o primeiro o bloco, o segundo em linha */
 alinhar-encaixe-rolagem-mouse: centro;
 
-/* Global values */
+/* Valores globais */
 alinhar-encaixe-rolagem-mouse: herdar;
 alinhar-encaixe-rolagem-mouse: inicial;
 alinhar-encaixe-rolagem-mouse: reverter;
