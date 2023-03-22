@@ -1,4 +1,4 @@
-O modificador FolEs `aparência` define a altura mínima de um elemento. Dessa forma, o valor da propriedade `altura` nunca será menor do que o valor especificado para esse modificador.
+O modificador FolEs `aparência` é utilizado para controlar a aparência nativa da interface do usuário, que é baseada no tema do sistema operacional.
 
 # Sintaxe
 
@@ -9,29 +9,19 @@ aparência: auto;
 aparência: botão-menu;
 aparência: campo-texto;
 
-/* Valores 'auto' - todos os valores abaixo possuem o mesmo comportamento do valor 'auto' */
-aparência: auto;
-aparência: auto;
-aparência: auto;
-aparência: auto;
-aparência: auto;
-
-        "botão": "button",
-        "caixa-selecao": "checkbox",
-        "caixa-seleção": "checkbox",
-        "caixa-listagem": "listbox",
-        "lista-menu": "menulist",
-        "metro": "meter",
-        "barra-progresso": "progress-bar",
-        "apertar-botao": "push-button",
-        "apertar-botão": "push-button",
-        "radio": "radio",
-        "campo-busca": "searchfield",
-        "deslizar-horizontal": "slider-horizontal",
-        "botao-quadrado": "square-button",
-        "botão-quadrado": "square-button",
-        "area-texto": "textarea",
-        "área-texto": "textarea",
+/* Valores compatíveis - todos os valores abaixo possuem o mesmo comportamento do valor 'auto' */
+aparência: botão;
+aparência: caixa-seleção;
+aparência: caixa-listagem;
+aparência: lista-menu;
+aparência: metro;
+aparência: barra-progresso;
+aparência: apertar-botão;
+aparência: rádio;
+aparência: campo-busca;
+aparência: deslizar-horizontal;
+aparência: botão-quadrado";
+aparência: área-texto";
 
 /* Valores globais */
 aparência: herdar;
