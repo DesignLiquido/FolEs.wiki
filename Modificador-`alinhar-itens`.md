@@ -4,23 +4,23 @@ O modificador FolEs `alinhar-itens` define o valor da propriedade `alinhar-se` e
 
 ```foles
 /* Valores básicos */
-alinhar-itens: normal
-alinhar-itens: esticar
+alinhar-itens: normal;
+alinhar-itens: esticar;
 
 /* Valores de posição */
 /* O modificador não aceita os valores 'esquerda' e 'direita' */
-alinhar-itens: centro
-alinhar-itens: início
-alinhar-itens: fim
-alinhar-itens: flex-início
-alinhar-itens: flex-fim
-alinhar-itens: auto-início
-alinhar-itens: auto-fim
+alinhar-itens: centro;
+alinhar-itens: início;
+alinhar-itens: fim;
+alinhar-itens: flex-início;
+alinhar-itens: flex-fim;
+alinhar-itens: auto-início;
+alinhar-itens: auto-fim;
 
 /* Valores de linha de base */
-alinhar-itens: início-linha-base
-alinhar-itens: fim-linha-base
-alinhar-itens: linha-base
+alinhar-itens: início-linha-base;
+alinhar-itens: fim-linha-base;
+alinhar-itens: linha-base;
 alinhar-itens: seguro centro;
 alinhar-itens: inseguro centro;
 
