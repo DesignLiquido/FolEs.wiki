@@ -4,11 +4,11 @@ O modificador FolEs `ajustar-objeto` especifica como o conteúdo de um elemento 
 
 ```foles
 /* Valores específicos */
-ajustar-objeto: preencher
-ajustar-objeto: contém
-ajustar-objeto: cobrir
-ajustar-objeto: nenhum
-ajustar-objeto: diminuir-escala
+ajustar-objeto: preencher;
+ajustar-objeto: contém;
+ajustar-objeto: cobrir;
+ajustar-objeto: nenhum;
+ajustar-objeto: diminuir-escala;
 
 /* Valores globais */
 ajustar-objeto: herdar;
