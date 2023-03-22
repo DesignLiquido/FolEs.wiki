@@ -4,9 +4,9 @@ O modificador FolEs `agrupar-vazamento` se aplica a elementos do tipo [em-linha]
 
 ```foles
 /* Valores específicos */
-agrupar-vazamento: normal
-agrupar-vazamento: quebrar-palavras
-agrupar-vazamento: qualquer-lugar
+agrupar-vazamento: normal;
+agrupar-vazamento: quebrar-palavras;
+agrupar-vazamento: qualquer-lugar;
 
 /* Valores globais */
 agrupar-vazamento: herdar;
