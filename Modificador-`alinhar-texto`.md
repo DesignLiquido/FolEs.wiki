@@ -4,7 +4,6 @@ O modificador FolEs `alinhar-texto` define o alinhamento horizontal do conteúdo
 
 ```foles
 /* Valores específicos */
-alinhar-texto: inicio
 alinhar-texto: início
 alinhar-texto: fim
 alinhar-texto: esquerda
