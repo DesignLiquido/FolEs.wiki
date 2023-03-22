@@ -4,13 +4,13 @@ O modificador FolEs `alinhar-último-item` define o **alinhamento da última lin
 
 ```foles
 /* Valores específicos */
-alinhar-último-item: auto
-alinhar-último-item: início
-alinhar-último-item: fim
-alinhar-último-item: esquerda
-alinhar-último-item: direita
-alinhar-último-item: centro
-alinhar-último-item: justificar
+alinhar-último-item: auto;
+alinhar-último-item: início;
+alinhar-último-item: fim;
+alinhar-último-item: esquerda;
+alinhar-último-item: direita;
+alinhar-último-item: centro;
+alinhar-último-item: justificar;
 
 
 /* Valores globais */
