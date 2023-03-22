@@ -4,21 +4,21 @@ O modificador FolEs `alinhar-vertical` define o **alinhamento vertical** de um e
 
 ```foles
 /* Valores específicos */
-alinhar-vertical: linha-base
-alinhar-vertical: linha-inferior
-alinhar-vertical: linha-superior
-alinhar-vertical: topo-texto
-alinhar-vertical: base-texto
-alinhar-vertical: meio
-alinhar-vertical: superior
-alinhar-vertical: inferior
+alinhar-vertical: linha-base;
+alinhar-vertical: linha-inferior;
+alinhar-vertical: linha-superior;
+alinhar-vertical: topo-texto;
+alinhar-vertical: base-texto;
+alinhar-vertical: meio;
+alinhar-vertical: superior;
+alinhar-vertical: inferior;
 
 /* Valores de comprimento */
-alinhar-vertical: 10em
-alinhar-vertical: 4px
+alinhar-vertical: 10em;
+alinhar-vertical: 4px;
 
 /* Valores percentuais */
-alinhar-vertical: 20%
+alinhar-vertical: 20%;
 
 /* Valores globais */
 alinhar-vertical: herdar;
