@@ -5,7 +5,6 @@ O modificador FolEs `alinhar-último-item` define o alinhamento da última linha
 ```foles
 /* Valores específicos */
 alinhar-último-item: auto
-alinhar-último-item: inicio
 alinhar-último-item: início
 alinhar-último-item: fim
 alinhar-último-item: esquerda
