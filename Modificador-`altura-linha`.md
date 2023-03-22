@@ -4,7 +4,7 @@ O modificador FolEs `altura-linha` define a altura das linhas de um elemento. O 
 
 ```foles
 /* Valores específicos */
-altura-linha: normal
+altura-linha: normal;
 
 /* Valores numéricos sem quantificador */
 /* Este número será multiplicado pelo valor da propriedade tamanho-fonte */
