@@ -10,19 +10,15 @@ alinhar-se: esticar
 /* Valores de posição */
 /* O modificador não aceita os valores 'esquerda' e 'direita' */
 alinhar-se: centro
-alinhar-se: inicio
 alinhar-se: início
 alinhar-se: fim
-alinhar-se: auto-inicio
 alinhar-se: auto-início
 alinhar-se: auto-fim
-alinhar-se: flex-inicio
 alinhar-se: flex-início
 alinhar-se: flex-fim
 
 /* Valores de linha de base */
 alinhar-se: linha-base
-alinhar-se: inicio-linha-base
 alinhar-se: início-linha-base
 alinhar-se: fim-linha-base
 alinhar-se: esticar
