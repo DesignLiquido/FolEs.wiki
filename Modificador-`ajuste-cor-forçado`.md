@@ -4,8 +4,8 @@ O modificador FolEs `ajuste-cor-forçado` permite que os navegadores desativem d
 
 ```foles
 /* Valores específicos */
-ajuste-cor-forçado: auto        /* As cores do elemento são ajustadas pelo navegador */
-ajuste-cor-forçado: nenhum      /* As cores do elemento não são ajustadas pelo navegador */
+ajuste-cor-forçado: auto;        /* As cores do elemento são ajustadas pelo navegador */
+ajuste-cor-forçado: nenhum;      /* As cores do elemento não são ajustadas pelo navegador */
 
 /* Valores globais */
 ajuste-cor-forçado: herdar;
