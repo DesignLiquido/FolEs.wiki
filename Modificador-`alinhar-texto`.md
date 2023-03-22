@@ -4,14 +4,14 @@ O modificador FolEs `alinhar-texto` define o **alinhamento horizontal** do conte
 
 ```foles
 /* Valores específicos */
-alinhar-texto: início
-alinhar-texto: fim
-alinhar-texto: esquerda
-alinhar-texto: direita
-alinhar-texto: centro
-alinhar-texto: justificar
-alinhar-texto: justificar-tudo
-alinhar-texto: combinar-elemento-pai
+alinhar-texto: início;
+alinhar-texto: fim;
+alinhar-texto: esquerda;
+alinhar-texto: direita;
+alinhar-texto: centro;
+alinhar-texto: justificar;
+alinhar-texto: justificar-tudo;
+alinhar-texto: combinar-elemento-pai;
 
 
 /* Valores globais */
