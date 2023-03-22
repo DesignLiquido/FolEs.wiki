@@ -4,24 +4,24 @@ O modificador FolEs `alinhar-se` substitui o valor de `alinhar-itens` de um elem
 
 ```foles
 /* Valores básicos */
-alinhar-se: normal
-alinhar-se: esticar
+alinhar-se: normal;
+alinhar-se: esticar;
 
 /* Valores de posição */
 /* O modificador não aceita os valores 'esquerda' e 'direita' */
-alinhar-se: centro
-alinhar-se: início
-alinhar-se: fim
-alinhar-se: auto-início
-alinhar-se: auto-fim
-alinhar-se: flex-início
-alinhar-se: flex-fim
+alinhar-se: centro;
+alinhar-se: início;
+alinhar-se: fim;
+alinhar-se: auto-início;
+alinhar-se: auto-fim;
+alinhar-se: flex-início;
+alinhar-se: flex-fim;
 
 /* Valores de linha de base */
-alinhar-se: linha-base
-alinhar-se: início-linha-base
-alinhar-se: fim-linha-base
-alinhar-se: esticar
+alinhar-se: linha-base;
+alinhar-se: início-linha-base;
+alinhar-se: fim-linha-base;
+alinhar-se: esticar;
 
 /* Valores de vazamento */
 alinhar-se: seguro centro;
