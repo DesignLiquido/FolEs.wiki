@@ -4,8 +4,8 @@ O modificador FolEs `ajustar-tamanho-fonte` define o tamanho das letras minúscu
 
 ```foles
 /* Valores específicos */
-ajustar-tamanho-fonte: nenhum       /* Utiliza o valor especificado em tamanho-fonte */
-ajustar-tamanho-fonte: 0.5      /* Letras minúsculas terão metade do valor especificado em tamanho-fonte */
+ajustar-tamanho-fonte: nenhum;       /* Utiliza o valor especificado em tamanho-fonte */
+ajustar-tamanho-fonte: 0.5;      /* Letras minúsculas terão metade do valor especificado em tamanho-fonte */
 
 /* Valores globais */
 ajustar-tamanho-fonte: herdar;
