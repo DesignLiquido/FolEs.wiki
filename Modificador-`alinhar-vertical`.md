@@ -1,4 +1,4 @@
-O modificador FolEs `alinhar-vertical` define o **alinhamento vertical** de um elemento com [exibição](https://developer.mozilla.org/pt-BR/docs/Web/CSS/display) em linha (`inline`), de bloco em linha (`inline-block`) ou da célula de uma tabela.
+O modificador FolEs `alinhar-vertical` define o **alinhamento vertical** de um elemento com [exibição](https://developer.mozilla.org/pt-BR/docs/Web/CSS/display) em linha (`inline`), de bloco em linha (`inline-block`) ou da célula de uma [tabela](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Table).
 
 # Sintaxe
 
