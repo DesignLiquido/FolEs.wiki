@@ -1,4 +1,4 @@
-O modificador FolEs `alinhar-último-item` define o alinhamento da última linha de um bloco ou linha, logo antes de uma quebra de linha forçada.
+O modificador FolEs `alinhar-último-item` define o **alinhamento da última linha** de um bloco ou linha, logo antes de uma quebra de linha forçada.
 
 # Sintaxe
 
