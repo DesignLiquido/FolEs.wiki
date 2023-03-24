@@ -1,16 +1,18 @@
-O modificador FolEs `borda-direita` define a altura mínima de um elemento. Dessa forma, o valor da propriedade `altura` nunca será menor do que o valor especificado para esse modificador.
+O modificador FolEs `borda-direita` define todas as propriedades da [borda](https://developer.mozilla.org/en-US/docs/Web/CSS/border) direita de um elemento.
 
 # Sintaxe
 
 ```foles
 /* Valores específicos */
-borda-direita: auto;
+borda-direita: fina;
+borda-direita: média;
+borda-direita: espessa;
 
+/* Valores abreviados */
+borda-direita: 2px;
+borda-direita: 5px pontilhado;
+borda-direita: média pontilhado verde;
 
-        "fina": "thin",
-        "media": "medium",
-        "média": "medium",
-        "espessa": "th
 /* Valores globais */
 borda-direita: herdar;
 borda-direita: inicial;
@@ -19,6 +21,13 @@ borda-direita: reverter-camada;
 borda-direita: desarmar;
 
 ```
+
+# Atribuição Abreviada
+Esta propriedade é um atalho para as seguintes propriedades FolEs:
+* `largura-borda-direita`;
+* `estilo-borda-direita`;
+* `cor-borda-direita`;
+
 
 # Tradução para CSS
 
