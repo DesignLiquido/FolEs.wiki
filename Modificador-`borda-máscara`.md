@@ -3,6 +3,7 @@ O modificador FolEs `borda-máscara` é uma propriedade de [atribuição abrevia
 # Sintaxe
 
 ```foles
+/* origem | fatiar */
 borda-máscara: url("border-mask.png") 25;
 
 /* origem | fatiar | repetição */
