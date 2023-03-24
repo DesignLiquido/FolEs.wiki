@@ -1,0 +1,34 @@
+O modificador FolEs `borda-esquerda` define todas as propriedades da [borda](https://developer.mozilla.org/en-US/docs/Web/CSS/border) esquerda de um elemento.
+
+# Sintaxe
+
+```foles
+/* Valores específicos */
+borda-esquerda: fina;
+borda-esquerda: média;
+borda-esquerda: espessa;
+
+/* Valores abreviados */
+borda-esquerda: 2px;
+borda-esquerda: 5px pontilhado;
+borda-esquerda: média pontilhado verde;
+
+/* Valores globais */
+borda-esquerda: herdar;
+borda-esquerda: inicial;
+borda-esquerda: reverter;
+borda-esquerda: reverter-camada;
+borda-esquerda: desarmar;
+
+```
+
+# Atribuição Abreviada
+Esta propriedade é um atalho para as seguintes propriedades FolEs:
+* `largura-borda-esquerda`;
+* `estilo-borda-esquerda`;
+* `cor-borda-esquerda`;
+
+
+# Tradução para CSS
+
+`borda-esquerda` é traduzido para [`border-left`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-left).
