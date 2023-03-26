@@ -8,8 +8,8 @@ combinar-texto-vertical: tudo;
 combinar-texto-vertical: nenhum;
 
 /* Valores de dígito */
-combinar-texto-vertical: dígitos;      /* encaixa 2 dígitos horizontais consecutivos dentro do texto vertical */
-combinar-texto-vertical: dígitos 4;      /* encaixa 4 dígitos horizontais consecutivos dentro do texto vertical */
+combinar-texto-vertical: dígitos;  /* encaixa 2 dígitos horizontais consecutivos dentro do texto vertical */
+combinar-texto-vertical: dígitos 4;  /* encaixa 4 dígitos horizontais consecutivos dentro do texto vertical */
 
 /* Valores globais */
 combinar-texto-vertical: herdar;
