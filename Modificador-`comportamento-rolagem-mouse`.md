@@ -4,7 +4,9 @@ O modificador FolEs `comportamento-rolagem-mouse` é uma propriedade de [atribui
 
 ```foles
 /* estilo */
-comportamento-rolagem-mouse: sólido;
+comportamento-rolagem-mouse: auto;   /* valor padrão */
+comportamento-rolagem-mouse: conter;
+comportamento-rolagem-mouse: nenhum;
 
 /* Valores globais */
 comportamento-rolagem-mouse: herdar;
