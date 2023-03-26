@@ -3,7 +3,7 @@ O modificador FolEs `comportamento-rolagem-mouse` é uma propriedade de [atribui
 # Sintaxe
 
 ```foles
-/* estilo */
+/* Valores específicos */
 comportamento-rolagem-mouse: auto;   /* valor padrão */
 comportamento-rolagem-mouse: conter;
 comportamento-rolagem-mouse: nenhum;
