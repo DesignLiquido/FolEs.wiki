@@ -1,4 +1,4 @@
-O modificador FolEs `contém` indica que um elemento e seu conteúdo são, tanto quanto possível, **independentes do resto da árvore do documento**. A contenção permite isolar uma subseção do DOM, fornecendo benefícios de desempenho e limitando os cálculos de layout, estilo, pintura, tamanho ou qualquer combinação a uma subárvore DOM, em vez da página inteira. A contenção também pode ser usada para definir o escopo de contadores e citações CSS.
+O modificador FolEs `contém` indica que um elemento e seu conteúdo são, tanto quanto possível, **independentes do resto da árvore do documento**. A contenção permite isolar uma subseção do DOM, fornecendo benefícios de desempenho e limitando os cálculos de layout, estilo, pintura, tamanho ou qualquer combinação a uma subárvore DOM, em vez da página inteira. A contenção também pode ser usada para definir o escopo de propriedades com contadores e citações CSS.
 
 # Sintaxe
 
