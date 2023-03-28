@@ -1,4 +1,4 @@
-O modificador FolEs `cor-borda-esquerda` define a cor da borda esquerda de um elemento. A propriedade é especificada como um valor único.
+O modificador FolEs `cor-borda-esquerda` define a cor da borda esquerda de um elemento. A propriedade é especificada com um valor único.
 
 # Sintaxe
 
@@ -6,7 +6,7 @@ O modificador FolEs `cor-borda-esquerda` define a cor da borda esquerda de um el
 /* cores */
 cor-borda-esquerda: amarelo;
 cor-borda-esquerda: #ffbb00;
-cor-borda-esquerda: rgb(255 0 0);
+cor-borda-esquerda: rgb(255, 0, 0);
 cor-borda-esquerda: hsl(100deg 50% 25% / 0.75);
 cor-borda-esquerda: transparente;
 
