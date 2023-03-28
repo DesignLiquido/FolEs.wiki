@@ -7,6 +7,9 @@ O cursor é normalmente uma linha vertical fina que pisca para ajudar a torná-l
 # Sintaxe
 
 ```foles
+/* Valores específicos */
+cor-cursor: auto;
+
 /* cor */
 cor-cursor: #f92525;
 cor-cursor: rgb(30, 222, 121);
