@@ -21,7 +21,6 @@ cor-cursor: inicial;
 cor-cursor: reverter;
 cor-cursor: reverter-camada;
 cor-cursor: desarmar;
-
 ```
 
 # Tradução para CSS
