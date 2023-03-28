@@ -12,9 +12,6 @@ cor-cursor: #f92525;
 cor-cursor: rgb(30, 222, 121);
 cor-cursor: azul;
 
-/* Valores específicos */
-cor-cursor: inverter;
-
 /* Valores globais */
 cor-cursor: herdar;
 cor-cursor: inicial;
