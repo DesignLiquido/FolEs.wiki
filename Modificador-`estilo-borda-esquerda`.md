@@ -1,4 +1,4 @@
-O modificador FolEs `estilo-borda-esquerda` define o estilo de linha da parte esquerda de um elemento.
+O modificador FolEs `estilo-borda-esquerda` define o estilo de linha da borda esquerda de um elemento.
 
 # Sintaxe
 
