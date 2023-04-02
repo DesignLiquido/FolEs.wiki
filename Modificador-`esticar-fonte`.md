@@ -4,11 +4,15 @@ O modificador FolEs `esticar-fonte` define uma fonte normal, condensada ou expan
 
 ```foles
 /* Valores específicos */
-esticar-fonte: auto;
-esticar-fonte: auto;
-esticar-fonte: auto;
-esticar-fonte: auto;
-esticar-fonte: auto;
+esticar-fonte: ultra-condensada;
+esticar-fonte: extra-condensada;
+esticar-fonte: condensada;
+esticar-fonte: semi-condensada;
+esticar-fonte: normal;
+esticar-fonte: semi-expandida;
+esticar-fonte: expandida;
+esticar-fonte: extra-expandida;
+esticar-fonte: ultra-expandida;
 
 /* Valores percentuais */
 esticar-fonte: 50%;
