@@ -4,23 +4,16 @@ O modificador FolEs `estilo-borda-direita` define o estilo de linha da parte dir
 
 ```foles
 /* Valores de estilo */
-estilo-borda-direita: 120;
-estilo-borda-direita: 10em;
-estilo-borda-direita: 100vh;
-estilo-borda-direita: 100vh;
-estilo-borda-direita: 100vh;
-
-   "tracejado": "dashed",
-    "pontilhado": "dotted",
-    "entalhado": "groove",
-    "solido": "solid",
-    "sólido": "solid",
-    "duplicado": "double",
-    "sulcado": "ridge",
-    "embutido": "inset",
-    "saltado": "outset",
-    "escondido": "hidden",
-    "nenhum": "none",
+estilo-borda-direita: nenhum;
+estilo-borda-direita: tracejado;
+estilo-borda-direita: pontilhado;
+estilo-borda-direita: entalhado;
+estilo-borda-direita: sólido;
+estilo-borda-direita: duplicado;
+estilo-borda-direita: sulcado;
+estilo-borda-direita: embutido;
+estilo-borda-direita: saltado;
+estilo-borda-direita: escondido;
 
 /* Valores globais */
 estilo-borda-direita: herdar;
