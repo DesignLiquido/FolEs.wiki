@@ -1,4 +1,4 @@
-O modificador FolEs `estilo-borda-direita` define o estilo de linha da parte direita de um elemento.
+O modificador FolEs `estilo-borda-direita` define o estilo de linha da borda direita de um elemento.
 
 # Sintaxe
 
