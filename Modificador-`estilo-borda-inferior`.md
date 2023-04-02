@@ -1,4 +1,4 @@
-O modificador FolEs `estilo-borda-inferior` define o estilo de linha da parte inferior de um elemento.
+O modificador FolEs `estilo-borda-inferior` define o estilo de linha da borda inferior de um elemento.
 
 # Sintaxe
 
