@@ -53,18 +53,12 @@ fonte: desarmar;
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `fonte-texto`;
-* `fonte-texto`;
-* `fonte-texto`;
-* `fonte-texto`;
-* `fonte-texto`;
-
-[font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family)
-[font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size)
-[font-stretch](https://developer.mozilla.org/en-US/docs/Web/CSS/font-stretch)
-[font-style](https://developer.mozilla.org/en-US/docs/Web/CSS/font-style)
-[font-variant](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant)
-[font-weight](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight)
-[line-height](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height)
+* `tamanho-fonte`;
+* `esticar-fonte`;
+* `estilo-fonte`;
+* `variação-fonte`;
+* `espessura-fonte`;
+* `altura-linha`;
 
 # Tradução para CSS
 
