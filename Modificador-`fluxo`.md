@@ -4,18 +4,12 @@ O modificador FolEs `fluxo` define se um elemento deve ser movido abaixo dos ele
 
 ```foles
 /* Valores específicos */
-fluxo: auto;
-fluxo: auto;
-fluxo: auto;
-fluxo: auto;
-
-        "nenhum": "none",
-        "esquerda": "left",
-        "direita": "right",
-        "ambos": "both",
-        "inicio-em-linha": "inline-start",
-        "início-em-linha": "inline-start",
-        "fim-em-linha": "inline-end",
+fluxo: nenhum;
+fluxo: esquerda;
+fluxo: direita;
+fluxo: ambos;
+fluxo: início-em-linha;
+fluxo: fim-em-linha;
 
 /* Valores globais */
 fluxo: herdar;
