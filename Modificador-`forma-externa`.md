@@ -4,17 +4,11 @@ O modificador FolEs `forma-externa` define uma forma - que pode ou não ser reta
 
 ```foles
 /* Valores específicos */
-forma-externa: auto;
-forma-externa: auto;
-forma-externa: auto;
-forma-externa: auto;
-
-        "nenhuma": "none",
-        "margem-caixa": "margin-box",
-        "conteudo-caixa": "content-box",
-        "conteúdo-caixa": "content-box",
-        "borda-caixa": "border-box",
-        "preenchimento-caixa": "padding-box",
+forma-externa: nenhuma;
+forma-externa: margem-caixa;
+forma-externa: conteúdo-caixa;
+forma-externa: borda-caixa;
+forma-externa: preenchimento-caixa;
 
 /* Valores globais */
 forma-externa: herdar;
