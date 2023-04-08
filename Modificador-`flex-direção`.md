@@ -1,4 +1,4 @@
-O modificador FolEs `flex-direção` define como os items flexíveis são colocados no contâiner, definindo sua posição no eixo principal e também sua direção (normal ou reversa).
+O modificador FolEs `flex-direção` define como os items flexíveis são colocados no contêiner, definindo sua posição no eixo principal e também sua direção (normal ou reversa).
 
 # Sintaxe
 
