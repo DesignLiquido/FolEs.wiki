@@ -1,4 +1,4 @@
-O modificador FolEs `início-borda-início-borda-máscara` especifica a **distância** pela qual [a borda da máscara](https://developer.mozilla.org/en-US/docs/Web/CSS/mask-border) de um elemento é definida **fora de seu próprio bloco**.
+O modificador FolEs `início-borda-máscara` especifica a **distância** pela qual [a borda da máscara](https://developer.mozilla.org/en-US/docs/Web/CSS/mask-border) de um elemento é definida **fora de seu próprio bloco**.
 
 # Sintaxe
 
