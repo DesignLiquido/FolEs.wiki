@@ -36,7 +36,7 @@ máscara: conteúdo;
 máscara: texto;
 
 /* Valores de imagem */
-máscara: url(mask.png); /* Pixel image used as mask */
+máscara: url(mask.png); /* Imagem PNG utilizada como máscara */
 máscara: url(masks.svg#star); /* Elemento #star contido nos gráficos do arquivo SVG utilizado como máscara */
 
 /* Valores combinados */
