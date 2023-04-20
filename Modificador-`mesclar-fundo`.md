@@ -11,7 +11,7 @@ mesclar-fundo: alternar;
 mesclar-fundo: escurecer;
 mesclar-fundo: clarear;
 mesclar-fundo: subexposição;
-mesclar-fundo: contraste;
+mesclar-fundo: cores-quentes;
 mesclar-fundo: luz-forte;
 mesclar-fundo: luz-fraca;
 mesclar-fundo: diferença;
@@ -19,7 +19,7 @@ mesclar-fundo: excluir;
 mesclar-fundo: espaçar;
 mesclar-fundo: matiz;
 mesclar-fundo: saturar;
-mesclar-fundo: mesclar-cor;
+mesclar-fundo: colorir;
 mesclar-fundo: luminosidade;
 
 /* Dois valores, sendo um para cada fundo */
