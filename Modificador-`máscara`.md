@@ -3,7 +3,7 @@ O modificador FolEs `máscara` é uma propriedade de [atribuição abreviada](ht
 # Sintaxe
 
 ```foles
-/* Keyword values */
+/* Valores específicos */
 máscara: nenhuma;
 máscara: auto;
 máscara: alfa;
@@ -18,34 +18,28 @@ máscara: espaçar;
 máscara: arredondar;
 máscara: não-repetir;
 máscara: arredondar;
-
-
-
-        "adicionar": "add",
-        "subtrair": "subtract",
-        "cruzar": "intersect",
-        "excluir": "exclude",
-        "conteudo-caixa": "content-box",
-        "conteúdo-caixa": "content-box",
-        "preenchimento-caixa": "padding-box",
-        "borda-caixa": "border-box",
-        "margem-caixa": "margin-box",
-        "completar-caixa": "fill-box",
-        "delimitar-caixa": "stroke-box",
-        "visualizar-caixa": "view-box",
-        "nao-recortar": "no-clip",
-        "não-recortar": "no-clip",
-        "borda": "border",
-        "preenchimento": "padding",
-        "conteudo": "content",
-        "conteúdo": "content",
-        "texto": "text",
+máscara: adicionar;
+máscara: subtrair;
+máscara: cruzar;
+máscara: excluir;
+máscara: conteúdo-caixa;
+máscara: preenchimento-caixa;
+máscara: borda-caixa;
+máscara: margem-caixa;
+máscara: completar-caixa;
+máscara: delimitar-caixa;
+máscara: visualizar-caixa;
+máscara: não-recortar;
+máscara: borda;
+máscara: preenchimento;
+máscara: conteúdo;
+máscara: texto;
 
 /* Valores de imagem */
 máscara: url(mask.png); /* Pixel image used as mask */
 máscara: url(masks.svg#star); /* Elemento #star contido nos gráficos do arquivo SVG utilizado como máscara */
 
-/* Combined values */
+/* Valores combinados */
 máscara: url(masks.svg#star) luminância; /* Elemento do arquivo SVG utilizado como máscara com luminância */
 máscara: url(masks.svg#star) 40px 20px; /* Elemento do arquivo SVG utilizado como máscara e posicionado 40px da região superior e 20px da região esquerda */
 
