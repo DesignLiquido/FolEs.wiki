@@ -22,6 +22,11 @@ contém: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `contém`;
+- `contem`;
+
 # Tradução para CSS
 
 `contém` é traduzido para [`contain`](https://developer.mozilla.org/en-US/docs/Web/CSS/contain).
