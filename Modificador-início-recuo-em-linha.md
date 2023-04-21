@@ -20,6 +20,11 @@ início-recuo-em-linha: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `início-recuo-em-linha`
+- `inicio-recuo-em-linha`
+
 # Tradução para CSS
 
 `início-recuo-em-linha` é traduzido para [`padding-inline-start`](https://developer.mozilla.org/en-US/docs/Web/CSS/padding-inline-start).
