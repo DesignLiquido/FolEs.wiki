@@ -43,6 +43,11 @@ exibição: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `exibição`
+- `exibicao`
+
 # Tradução para CSS
 
 `exibição` é traduzido para [`display`](https://developer.mozilla.org/en-US/docs/Web/CSS/display).
