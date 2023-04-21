@@ -15,8 +15,12 @@ modo-máscara: inicial;
 modo-máscara: reverter;
 modo-máscara: reverter-camada;
 modo-máscara: desarmar;
-
 ```
+
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `modo-máscara`
+- `modo-mascara`
 
 # Tradução para CSS
 
