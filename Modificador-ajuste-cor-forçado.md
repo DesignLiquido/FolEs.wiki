@@ -18,8 +18,8 @@ ajuste-cor-forçado: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `ajuste-cor-forçado`;
-- `ajuste-cor-forcado`;
+- `ajuste-cor-forçado`
+- `ajuste-cor-forcado`
 
 # Tradução para CSS
 
