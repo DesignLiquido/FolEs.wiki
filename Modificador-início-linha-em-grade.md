@@ -19,6 +19,11 @@ início-linha-em-grade: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `início-linha-em-grade`
+- `inicio-linha-em-grade`
+
 # Tradução para CSS
 
 `início-linha-em-grade` é traduzido para [`grid-row-start`](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-row-start).
