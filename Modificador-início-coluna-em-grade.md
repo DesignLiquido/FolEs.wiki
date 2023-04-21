@@ -18,6 +18,11 @@ início-coluna-em-grade: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `início-coluna-em-grade`
+- `inicio-coluna-em-grade`
+
 # Tradução para CSS
 
 `início-coluna-em-grade` é traduzido para [`grid-column-start`](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-column-start).
