@@ -30,6 +30,10 @@ Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `estilo-ênfase-texto`;
 * `cor-ênfase-texto`;
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `ênfase-texto`
+- `enfase-texto`
 
 # Tradução para CSS
 
