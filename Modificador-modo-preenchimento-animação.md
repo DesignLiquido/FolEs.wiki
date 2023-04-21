@@ -18,6 +18,11 @@ modo-preenchimento-animação: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `modo-preenchimento-animação`
+- `modo-preenchimento-animacao`
+
 # Tradução para CSS
 
 `modo-preenchimento-animação` é traduzido para [`animation-fill-mode`](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-fill-mode).
