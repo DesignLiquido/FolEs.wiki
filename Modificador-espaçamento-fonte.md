@@ -17,6 +17,11 @@ espaçamento-fonte: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `espaçamento-fonte`
+- `espacamento-fonte`
+
 # Tradução para CSS
 
 `espaçamento-fonte` é traduzido para [`font-kerning`](https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning).
