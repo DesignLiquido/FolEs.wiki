@@ -24,6 +24,11 @@ indentação-texto: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `indentação-texto`
+- `indentacao-texto`
+
 # Tradução para CSS
 
 `indentação-texto` é traduzido para [`text-indent`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-indent).
