@@ -18,6 +18,11 @@ decoração-estilo-texto: reverter-camada;
 decoração-estilo-texto: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `decoração-estilo-texto`
+- `decoracao-estilo-texto`
+
 # Tradução para CSS
 
 `decoração-estilo-texto` é traduzido para [`text-decoration-style`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration-style).
