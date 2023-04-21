@@ -25,8 +25,8 @@ altura-mínima: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `altura-mínima`;
-- `altura-minima`;
+- `altura-mínima`
+- `altura-minima`
 
 # Tradução para CSS
 
