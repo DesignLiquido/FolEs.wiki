@@ -20,6 +20,11 @@ largura-início-borda-em-bloco: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `largura-início-borda-em-bloco`
+- `largura-inicio-borda-em-bloco`
+
 # Tradução para CSS
 
 `largura-início-borda-em-bloco` é traduzido para [`border-block-start-width`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-block-start-width).
