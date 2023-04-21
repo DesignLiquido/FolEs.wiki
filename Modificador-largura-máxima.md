@@ -23,6 +23,11 @@ largura-máxima: reverter-camada;
 largura-máxima: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `largura-máxima`
+- `largura-maxima`
+
 # Tradução para CSS
 
 `largura-máxima` é traduzido para [`max-width`](https://developer.mozilla.org/en-US/docs/Web/CSS/max-width).
