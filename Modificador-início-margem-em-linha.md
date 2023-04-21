@@ -21,6 +21,11 @@ início-margem-em-linha: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `início-margem-em-linha`
+- `inicio-margem-em-linha`
+
 # Tradução para CSS
 
 `início-margem-em-linha` é traduzido para [`margin-inline-start`](https://developer.mozilla.org/en-US/docs/Web/CSS/margin-inline-start).
