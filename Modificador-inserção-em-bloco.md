@@ -29,6 +29,10 @@ Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `início-inserção-em-bloco`;
 * `inserção-em-bloco-fim`;
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `inserção-em-bloco`
+- `insercao-em-bloco`
 
 # Tradução para CSS
 
