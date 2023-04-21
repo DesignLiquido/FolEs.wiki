@@ -27,6 +27,11 @@ início-borda-máscara: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `início-borda-máscara`
+- `inicio-borda-mascara`
+
 # Tradução para CSS
 
 `início-borda-máscara` é traduzido para [`mask-border-outset`](https://developer.mozilla.org/en-US/docs/Web/CSS/mask-border-outset).
