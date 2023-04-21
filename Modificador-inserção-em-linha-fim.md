@@ -23,6 +23,11 @@ inserção-em-linha-fim: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `inserção-em-linha-fim`
+- `insercao-em-linha-fim`
+
 # Tradução para CSS
 
 `inserção-em-linha-fim` é traduzido para [`inset-inline-end`](https://developer.mozilla.org/en-US/docs/Web/CSS/inset-inline-end).
