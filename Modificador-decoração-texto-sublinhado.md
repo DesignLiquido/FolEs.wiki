@@ -16,6 +16,11 @@ decoração-texto-sublinhado: reverter-camada;
 decoração-texto-sublinhado: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `decoração-texto-sublinhado`
+- `decoracao-texto-sublinhado`
+
 # Tradução para CSS
 
 `decoração-texto-sublinhado` é traduzido para [`text-decoration-skip-ink`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration-skip-ink).
