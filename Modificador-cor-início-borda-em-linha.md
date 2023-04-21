@@ -15,6 +15,11 @@ cor-início-borda-em-linha: reverter-camada;
 cor-início-borda-em-linha: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `cor-início-borda-em-linha`
+- `cor-inicio-borda-em-linha`
+
 # Tradução para CSS
 
 `cor-início-borda-em-linha` é traduzido para [`border-inline-start-color`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-inline-start-color).
