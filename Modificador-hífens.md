@@ -17,6 +17,11 @@ hífens: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `hífens`
+- `hifens`
+
 # Tradução para CSS
 
 `hifens` é traduzido para [`hyphens`](https://developer.mozilla.org/en-US/docs/Web/CSS/hyphens).
