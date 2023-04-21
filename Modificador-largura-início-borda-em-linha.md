@@ -20,6 +20,11 @@ largura-início-borda-em-linha: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `largura-início-borda-em-linha`
+- `largura-inicio-borda-em-linha`
+
 # Tradução para CSS
 
 `largura-início-borda-em-linha` é traduzido para [`border-inline-start-width`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-inline-start-width).
