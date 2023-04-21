@@ -19,6 +19,11 @@ direção: reverter-camada;
 direção: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `direção`
+- `direcao`
+
 # Tradução para CSS
 
 `direção` é traduzido para [`direction`](https://developer.mozilla.org/en-US/docs/Web/CSS/direction).
