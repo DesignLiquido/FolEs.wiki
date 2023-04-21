@@ -22,6 +22,11 @@ espaçamento-letras: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `espaçamento-letras`
+- `espacamento-letras`
+
 # Tradução para CSS
 
 `espaçamento-letras` é traduzido para [`letter-spacing`](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing).
