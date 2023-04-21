@@ -22,6 +22,11 @@ decoração-espessura-texto: reverter-camada;
 decoração-espessura-texto: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `decoração-espessura-texto`
+- `decoracao-espessura-texto`
+
 # Tradução para CSS
 
 `decoração-espessura-texto` é traduzido para [`text-decoration-thickness`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration-thickness).
