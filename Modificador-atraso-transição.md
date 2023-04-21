@@ -18,8 +18,8 @@ atraso-transição: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `atraso-transição`;
-- `atraso-transicao`;
+- `atraso-transição`
+- `atraso-transicao`
 
 # Tradução para CSS
 
