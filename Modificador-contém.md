@@ -24,8 +24,8 @@ contém: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `contém`;
-- `contem`;
+- `contém`
+- `contem`
 
 # Tradução para CSS
 
