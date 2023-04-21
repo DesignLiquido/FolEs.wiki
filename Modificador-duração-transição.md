@@ -17,6 +17,11 @@ duração-transição: reverter-camada;
 duração-transição: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `duração-transição`
+- `duracao-transicao`
+
 # Tradução para CSS
 
 `duração-transição` é traduzido para [`transition-duration`](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-duration).
