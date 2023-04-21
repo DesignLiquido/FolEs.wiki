@@ -37,6 +37,11 @@ Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `espaçamento-linhas`;
 * `espaçamento-colunas`;
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `espaçamento`
+- `espacamento`
+
 # Tradução para CSS
 
 `espaçamento` é traduzido para [`gap`](https://developer.mozilla.org/en-US/docs/Web/CSS/gap).
