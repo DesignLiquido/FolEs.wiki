@@ -16,6 +16,11 @@ impressão-ajuste-cor: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `impressão-ajuste-cor`
+- `impressao-ajuste-cor`
+
 # Tradução para CSS
 
 `impressão-ajuste-cor` é traduzido para [`print-color-adjust`](https://developer.mozilla.org/en-US/docs/Web/CSS/print-color-adjust).
