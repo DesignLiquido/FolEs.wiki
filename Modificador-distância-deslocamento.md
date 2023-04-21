@@ -20,6 +20,11 @@ distância-deslocamento: reverter-camada;
 distância-deslocamento: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `distância-deslocamento`
+- `distancia-deslocamento`
+
 # Tradução para CSS
 
 `distância-deslocamento` é traduzido para [`offset-distance`](https://developer.mozilla.org/en-US/docs/Web/CSS/offset-distance).
