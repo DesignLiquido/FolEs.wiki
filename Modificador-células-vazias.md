@@ -18,6 +18,11 @@ células-vazias: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `células-vazias`
+- `celulas-vazias`
+
 # Tradução para CSS
 
 `células-vazias` é traduzido para [`empty-cells`](https://developer.mozilla.org/en-US/docs/Web/CSS/empty-cells).
