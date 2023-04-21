@@ -32,6 +32,11 @@ aparência: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `aparência`;
+- `aparencia`;
+
 # Tradução para CSS
 
 `aparência` é traduzido para [`appearance`](https://developer.mozilla.org/en-US/docs/Web/CSS/appearance).
