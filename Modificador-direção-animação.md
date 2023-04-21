@@ -17,6 +17,11 @@ direção-animação: reverter-camada;
 direção-animação: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `direção-animação`
+- `direcao-animacao`
+
 # Tradução para CSS
 
 `direção-animação` é traduzido para [`animation-direction`](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction).
