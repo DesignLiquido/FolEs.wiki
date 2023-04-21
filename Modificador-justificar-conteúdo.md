@@ -37,6 +37,11 @@ justificar-conteúdo: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `justificar-conteúdo`
+- `justificar-conteudo`
+
 # Tradução para CSS
 
 `justificar-conteúdo` é traduzido para [`justify-content`](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content).
