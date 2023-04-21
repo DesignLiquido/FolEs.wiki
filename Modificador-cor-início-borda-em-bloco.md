@@ -15,6 +15,11 @@ cor-início-borda-em-bloco: reverter-camada;
 cor-início-borda-em-bloco: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `cor-início-borda-em-bloco`
+- `cor-inicio-borda-em-bloco`
+
 # Tradução para CSS
 
 `cor-início-borda-em-bloco` é traduzido para [`border-block-start-color`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-block-start-color).
