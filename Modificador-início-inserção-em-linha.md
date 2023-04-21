@@ -22,6 +22,11 @@ início-inserção-em-linha: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `início-inserção-em-linha`
+- `inicio-insercao-em-linha`
+
 # Tradução para CSS
 
 `início-inserção-em-linha` é traduzido para [`inset-inline-start`](https://developer.mozilla.org/en-US/docs/Web/CSS/inset-inline-start).
