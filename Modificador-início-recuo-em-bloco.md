@@ -20,6 +20,11 @@ início-recuo-em-bloco: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `início-recuo-em-bloco`
+- `inicio-recuo-em-bloco`
+
 # Tradução para CSS
 
 `início-recuo-em-bloco` é traduzido para [`padding-block-start`](https://developer.mozilla.org/en-US/docs/Web/CSS/padding-block-start).
