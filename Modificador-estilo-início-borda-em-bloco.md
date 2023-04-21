@@ -24,6 +24,11 @@ estilo-início-borda-em-bloco: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `estilo-início-borda-em-bloco`
+- `estilo-inicio-borda-em-bloco`
+
 # Tradução para CSS
 
 `estilo-início-borda-em-bloco` é traduzido para [`border-block-start-style`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-block-start-style).
