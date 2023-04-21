@@ -21,6 +21,12 @@ espaçamento-linhas: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `espaçamento-linhas`
+- `espacamento-linhas`
+
+
 # Tradução para CSS
 
 `espaçamento-linhas` é traduzido para [`row-gap`](https://developer.mozilla.org/en-US/docs/Web/CSS/row-gap).
