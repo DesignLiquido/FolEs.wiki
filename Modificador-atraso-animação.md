@@ -20,6 +20,11 @@ atraso-animação: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `atraso-animação`;
+- `atraso-animacao`;
+
 # Tradução para CSS
 
 `atraso-animação` é traduzido para [`animation-delay`](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay).
