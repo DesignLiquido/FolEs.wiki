@@ -20,6 +20,11 @@ espaço-em-branco: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `espaço-em-branco`
+- `espaço-em-branco`
+
 # Tradução para CSS
 
 `espaço-em-branco` é traduzido para [`white-space`](https://developer.mozilla.org/en-US/docs/Web/CSS/white-space).
