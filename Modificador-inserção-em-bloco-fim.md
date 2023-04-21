@@ -23,6 +23,11 @@ inserção-em-bloco-fim: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `inserção-em-bloco-fim`
+- `insercao-em-bloco-fim`
+
 # Tradução para CSS
 
 `inserção-em-bloco-fim` é traduzido para [`inset-block-end`](https://developer.mozilla.org/en-US/docs/Web/CSS/inset-block-end).
