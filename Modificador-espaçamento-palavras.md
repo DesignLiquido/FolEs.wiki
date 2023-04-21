@@ -19,6 +19,11 @@ espaçamento-palavras: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `espaçamento-palavras`
+- `espacamento-palavras`
+
 # Tradução para CSS
 
 `espaçamento-palavras` é traduzido para [`word-spacing`](https://developer.mozilla.org/en-US/docs/Web/CSS/word-spacing).
