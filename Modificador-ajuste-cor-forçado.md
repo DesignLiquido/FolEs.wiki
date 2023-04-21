@@ -16,6 +16,11 @@ ajuste-cor-forçado: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `ajuste-cor-forçado`;
+- `ajuste-cor-forcado`;
+
 # Tradução para CSS
 
 `ajuste-cor-forçado` é traduzido para [`forced-color-adjust`](https://developer.mozilla.org/en-US/docs/Web/CSS/forced-color-adjust).
