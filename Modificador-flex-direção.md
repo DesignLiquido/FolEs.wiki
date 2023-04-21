@@ -18,6 +18,11 @@ flex-direção: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `flex-direção`
+- `flex-direcao`
+
 # Tradução para CSS
 
 `flex-direção` é traduzido para [`flex-direction`](https://developer.mozilla.org/en-US/docs/Web/CSS/flex-direction).
