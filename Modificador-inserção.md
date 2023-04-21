@@ -25,11 +25,10 @@ inserção: desarmar;
 
 ```
 
-# Atribuição Abreviada
-Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `início-inserção-em-linha`;
-* `inserção-em-linha-fim`;
-
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `inserção`
+- `insercao`
 
 # Tradução para CSS
 
