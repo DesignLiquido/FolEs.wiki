@@ -19,6 +19,11 @@ duração-animação: reverter-camada;
 duração-animação: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `duração-animação`
+- `duracao-animacao`
+
 # Tradução para CSS
 
 `duração-animação` é traduzido para [`animation-duration`](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration).
