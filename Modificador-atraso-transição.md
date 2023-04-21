@@ -16,6 +16,11 @@ atraso-transição: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `atraso-transição`;
+- `atraso-transicao`;
+
 # Tradução para CSS
 
 `atraso-transição` é traduzido para [`transition-delay`](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-delay).
