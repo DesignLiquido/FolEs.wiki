@@ -21,6 +21,12 @@ início-margem-em-bloco: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `início-margem-em-bloco`
+- `inicio-margem-em-bloco`
+
+
 # Tradução para CSS
 
 `início-margem-em-bloco` é traduzido para [`margin-block-start`](https://developer.mozilla.org/en-US/docs/Web/CSS/margin-block-start).
