@@ -63,6 +63,11 @@ Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `repetir-mascara`;
 * `tamanho-mascara`;
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `máscara`
+- `mascara`
+
 # Tradução para CSS
 
 `máscara` é traduzido para [`mask`](https://developer.mozilla.org/en-US/docs/Web/CSS/mask).
