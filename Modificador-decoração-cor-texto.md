@@ -17,6 +17,11 @@ decoração-cor-texto: reverter-camada;
 decoração-cor-texto: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `decoração-cor-texto`
+- `decoracao-cor-texto`
+
 # Tradução para CSS
 
 `decoração-cor-texto` é traduzido para [`text-decoration-color`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration-color).
