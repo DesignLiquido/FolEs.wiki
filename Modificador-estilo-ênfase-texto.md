@@ -22,6 +22,11 @@ estilo-ênfase-texto: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `estilo-ênfase-texto`
+- `estilo-enfase-texto`
+
 # Tradução para CSS
 
 `estilo-ênfase-texto` é traduzido para [`text-emphasis-style`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-emphasis-style).
