@@ -16,6 +16,11 @@ modo-borda-máscara: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `modo-borda-máscara`
+- `modo-borda-mascara`
+
 # Tradução para CSS
 
 `modo-borda-máscara` é traduzido para [`mask-border-mode`](https://developer.mozilla.org/en-US/docs/Web/CSS/mask-border-mode).
