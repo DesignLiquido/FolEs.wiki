@@ -22,6 +22,11 @@ espaçamento-coluna: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `espaçamento-coluna`
+- `espacamento-coluna`
+
 # Tradução para CSS
 
 `espaçamento-coluna` é traduzido para [`column-gap`](https://developer.mozilla.org/en-US/docs/Web/CSS/column-gap).
