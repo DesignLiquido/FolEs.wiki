@@ -21,6 +21,11 @@ citações: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `citações`;
+- `citacoes`;
+
 # Tradução para CSS
 
 `citações` é traduzido para [`quotes`](https://developer.mozilla.org/en-US/docs/Web/CSS/quotes).
