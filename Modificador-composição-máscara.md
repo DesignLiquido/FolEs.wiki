@@ -20,8 +20,8 @@ composição-máscara: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `composição-máscara`;
-- `composicao-mascara`;
+- `composição-máscara`
+- `composicao-mascara`
 
 # Tradução para CSS
 
