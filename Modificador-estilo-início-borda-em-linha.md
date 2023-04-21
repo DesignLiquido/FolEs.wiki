@@ -24,6 +24,11 @@ estilo-início-borda-em-linha: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `estilo-início-borda-em-linha`
+- `estilo-inicio-borda-em-linha`
+
 # Tradução para CSS
 
 `estilo-início-borda-em-linha` é traduzido para [`border-inline-start-style`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-inline-start-style).
