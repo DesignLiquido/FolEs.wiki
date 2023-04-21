@@ -16,6 +16,11 @@ decoração-texto: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `decoração-texto`
+- `decoracao-texto`
+
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `decoração-cor-texto `;
