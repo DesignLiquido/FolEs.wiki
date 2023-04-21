@@ -20,6 +20,11 @@ espaço-borda: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `espaço-borda`
+- `espaco-borda`
+
 # Tradução para CSS
 
 `espaço-borda` é traduzido para [`border-spacing`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-spacing).
