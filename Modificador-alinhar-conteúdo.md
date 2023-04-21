@@ -44,6 +44,11 @@ alinhar-conteúdo: reverter-camada;
 alinhar-conteúdo: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `alinhar-conteúdo`;
+- `alinhar-conteudo`;
+
 # Tradução para CSS
 
 `alinhar-conteúdo` é traduzido para [`align-content`](https://developer.mozilla.org/pt-BR/docs/Web/CSS/align-content).
