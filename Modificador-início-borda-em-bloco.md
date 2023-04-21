@@ -27,6 +27,11 @@ Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `estilo-início-borda-em-bloco`;
 * `largura-início-borda-em-bloco`;
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `início-borda-em-bloco`
+- `inicio-borda-em-bloco`
+
 # Tradução para CSS
 
 `início-borda-em-bloco` é traduzido para [`border-block-start`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-block-start).
