@@ -46,8 +46,8 @@ alinhar-conteúdo: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `alinhar-conteúdo`;
-- `alinhar-conteudo`;
+- `alinhar-conteúdo`
+- `alinhar-conteudo`
 
 # Tradução para CSS
 
