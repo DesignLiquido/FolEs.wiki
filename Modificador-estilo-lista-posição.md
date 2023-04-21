@@ -16,6 +16,11 @@ estilo-lista-posição: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `estilo-lista-posição`
+- `estilo-lista-posicao`
+
 # Tradução para CSS
 
 `estilo-lista-posição` é traduzido para [`list-style-position`](https://developer.mozilla.org/en-US/docs/Web/CSS/list-style-position).
