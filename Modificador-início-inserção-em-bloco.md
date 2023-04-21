@@ -22,6 +22,11 @@ início-inserção-em-bloco: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `início-inserção-em-bloco`
+- `inicio-insercao-em-bloco`
+
 # Tradução para CSS
 
 `início-inserção-em-bloco` é traduzido para [`inset-block-start`](https://developer.mozilla.org/en-US/docs/Web/CSS/inset-block-start).
