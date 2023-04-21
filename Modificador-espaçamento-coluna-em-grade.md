@@ -22,6 +22,12 @@ espaçamento-coluna-em-grade: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `espaçamento-coluna-em-grade`
+- `espacamento-coluna-em-grade`
+
+
 # Tradução para CSS
 
 `espaçamento-coluna-em-grade` é traduzido para [`grid-column-gap`](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-column-gap).
