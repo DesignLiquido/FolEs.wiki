@@ -21,6 +21,11 @@ O modificador FolEs `índice-z` define a ordem de aparição um elemento quando 
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `índice-z`
+- `indice-z`
+
 # Tradução para CSS
 
 `índice-z` é traduzido para [`z-index`](https://developer.mozilla.org/en-US/docs/Web/CSS/z-index).
