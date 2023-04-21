@@ -22,8 +22,8 @@ atraso-animação: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `atraso-animação`;
-- `atraso-animacao`;
+- `atraso-animação`
+- `atraso-animacao`
 
 # Tradução para CSS
 
