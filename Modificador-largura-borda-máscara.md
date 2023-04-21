@@ -33,6 +33,11 @@ largura-borda-máscara: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `largura-borda-máscara`
+- `largura-borda-mascara`
+
 # Tradução para CSS
 
 `largura-borda-máscara` é traduzido para [`mask-border-width`](https://developer.mozilla.org/en-US/docs/Web/CSS/mask-border-width).
