@@ -18,6 +18,11 @@ cor-ênfase-texto: desarmar;
 
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `cor-ênfase-texto`
+- `cor-enfase-texto`
+
 # Tradução para CSS
 
 `cor-ênfase-texto` é traduzido para [`text-emphasis-color`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-emphasis-color).
