@@ -23,6 +23,11 @@ largura-mínima: reverter-camada;
 largura-mínima: desarmar;
 ```
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `largura-mínima`
+- `largura-minima`
+
 # Tradução para CSS
 
 `largura-mínima` é traduzido para [`min-width`](https://developer.mozilla.org/en-US/docs/Web/CSS/min-width).
