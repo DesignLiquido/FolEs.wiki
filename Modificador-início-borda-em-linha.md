@@ -27,6 +27,11 @@ Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `estilo-início-borda-em-linha`;
 * `largura-início-borda-em-linha`;
 
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `início-borda-em-linha`
+- `inicio-borda-em-linha`
+
 # Tradução para CSS
 
 `início-borda-em-linha` é traduzido para [`border-inline-start`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-inline-start).
