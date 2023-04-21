@@ -36,8 +36,8 @@ O modificador FolEs `área-máscara` determina a área que é afetada por uma m�
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `área-máscara`;
-- `area-mascara`;
+- `área-máscara`
+- `area-mascara`
 
 # Tradução para CSS
 
