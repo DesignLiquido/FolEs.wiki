@@ -15,11 +15,11 @@ posição-direita: 10%;
 posição-direita: auto;
 
 /* Valores globais */
-posição-deslocamento: herdar;
-posição-deslocamento: inicial;
-posição-deslocamento: reverter;
-posição-deslocamento: reverter-camada;
-posição-deslocamento: desarmar;
+posição-direita: herdar;
+posição-direita: inicial;
+posição-direita: reverter;
+posição-direita: reverter-camada;
+posição-direita: desarmar;
 
 ```
 
