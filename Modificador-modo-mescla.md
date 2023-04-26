@@ -4,23 +4,23 @@ O modificador FolEs `modo-mescla` define como o conteúdo de um elemento deve se
 
 ```foles
 /* Valores específicos */
-mesclar-fundo: normal;
-mesclar-fundo: multiplicar;
-mesclar-fundo: sobrepor;
-mesclar-fundo: tela;
-mesclar-fundo: escurecer;
-mesclar-fundo: clarear;
-mesclar-fundo: subexposição;
-mesclar-fundo: cores-quentes;
-mesclar-fundo: luz-forte;
-mesclar-fundo: luz-fraca;
-mesclar-fundo: diferença;
-mesclar-fundo: excluir;
-mesclar-fundo: espaçar;
-mesclar-fundo: matiz;
-mesclar-fundo: saturar;
-mesclar-fundo: colorir;
-mesclar-fundo: luminosidade;
+modo-mescla: normal;
+modo-mescla: multiplicar;
+modo-mescla: sobrepor;
+modo-mescla: tela;
+modo-mescla: escurecer;
+modo-mescla: clarear;
+modo-mescla: subexposição;
+modo-mescla: cores-quentes;
+modo-mescla: luz-forte;
+modo-mescla: luz-fraca;
+modo-mescla: diferença;
+modo-mescla: excluir;
+modo-mescla: espaçar;
+modo-mescla: matiz;
+modo-mescla: saturar;
+modo-mescla: colorir;
+modo-mescla: luminosidade;
 
 /* Valores globais */
 modo-mescla: herdar;
