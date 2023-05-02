@@ -4,8 +4,6 @@ O modificador FolEs `posicionar-conteúdo` é uma propriedade de [atribuição a
 
 ```foles
 /* Valores de posição */
-posicionar-conteúdo: sólido;
-
 /* A propriedade 'alinhar-conteúdo' não aceita 'direita' e 'esquerda' como valores */
 posicionar-conteúdo: centro início;
 posicionar-conteúdo: início centro;
@@ -37,6 +35,11 @@ posicionar-conteúdo: desarmar;
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `alinhar-conteúdo`;
 * `justificar-conteúdo`;
+
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `posicionar-conteúdo`
+- `posicionar-conteudo`
 
 # Tradução para CSS
 
