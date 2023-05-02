@@ -33,8 +33,8 @@ posicionar-itens: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `alinhar-itens`;
-* `justificar-itens`;
+* `alinhar-itens`
+* `justificar-itens`
 
 # Tradução para CSS
 
