@@ -33,6 +33,10 @@ quebrar-após: reverter-camada;
 quebrar-após: desarmar;
 
 ```
+# Propriedade FolEs
+Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+- `quebrar-após`
+- `quebrar-apos`
 
 # Tradução para CSS
 
