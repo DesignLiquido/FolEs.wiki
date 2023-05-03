@@ -14,7 +14,7 @@ quebrar-página-após: verso;
 
 /* Valores globais */
 quebrar-página-após: herdar;
-quebrar-página-antes: inicial;
+quebrar-página-após: inicial;
 quebrar-página-após: reverter;
 quebrar-página-após: reverter-camada;
 quebrar-página-após: desarmar;
