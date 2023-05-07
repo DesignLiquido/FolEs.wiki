@@ -1,19 +1,17 @@
-O modificador FolEs `repetição-borda-máscara` 
+O modificador FolEs `repetição-borda-máscara` define **como** as [regiões de borda](https://developer.mozilla.org/en-US/docs/Web/CSS/border-image-slice#edge-regions) de uma imagem de origem **são ajustadas** para caber nas dimensões da [borda da máscara](https://developer.mozilla.org/en-US/docs/Web/CSS/mask-border) de um elemento .
 
 
 # Sintaxe
 
 ```foles
 /* Valores específicos */
-repetição-borda-máscara: auto;
-repetição-borda-máscara: nenhum;
-repetição-borda-máscara: nenhum;
+repetição-borda-máscara: esticar;
+repetição-borda-máscara: repetir;
+repetição-borda-máscara: arredondar;
+repetição-borda-máscara: espaçar;
 
-        "esticar": "stretch",
-        "repetir": "repeat",
-        "arredondar": "round",
-        "espacar": "space",
-        "espaçar": "space",
+/* superior e inferior | esquerda e direita */
+repetição-borda-máscara: arredondar esticar;
 
 /* Valores globais */
 repetição-borda-máscara: herdar;
