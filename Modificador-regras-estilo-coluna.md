@@ -6,22 +6,15 @@ O modificador FolEs `regras-estilo-coluna` define **o estilo da linha** desenhad
 ```foles
 /* Valores específicos */
 regras-estilo-coluna: tracejado;
-regras-estilo-coluna: tracejado;
-regras-estilo-coluna: tracejado;
-regras-estilo-coluna: tracejado;
-regras-estilo-coluna: tracejado;
-
-    "": "dashed",
-    "pontilhado": "dotted",
-    "entalhado": "groove",
-    "solido": "solid",
-    "sólido": "solid",
-    "duplicado": "double",
-    "sulcado": "ridge",
-    "embutido": "inset",
-    "saltado": "outset",
-    "escondido": "hidden",
-    "nenhum": "none",
+regras-estilo-coluna: pontilhado;
+regras-estilo-coluna: entalhado;
+regras-estilo-coluna: sólido;
+regras-estilo-coluna: duplicado;
+regras-estilo-coluna: sulcado;
+regras-estilo-coluna: embutido;
+regras-estilo-coluna: saltado;
+regras-estilo-coluna: escondido;
+regras-estilo-coluna: nenhum;
 
 /* Valores globais */
 regras-estilo-coluna: herdar;
