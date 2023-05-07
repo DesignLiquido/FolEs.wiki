@@ -1,5 +1,4 @@
-O modificador FolEs `recuo-rolagem-mouse` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que define **o preenchimento de rolagem em todos os lados de um elemento** de uma só vez, da mesma forma que a propriedade `preenchimento` faz para preencher de um elemento.
-
+O modificador FolEs `recuo-rolagem-mouse` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que define **o preenchimento de rolagem em todos os lados de um elemento** de uma só vez.
 # Sintaxe
 
 ```foles
