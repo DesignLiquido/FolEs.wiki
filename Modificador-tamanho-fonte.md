@@ -1,23 +1,17 @@
-O modificador FolEs `tamanho-fonte`
+O modificador FolEs `tamanho-fonte` define **o tamanho da fonte do texto** de uma aplicação. Alterar o tamanho da fonte também atualiza os tamanhos das unidades relativas ao tamanho da fonte, como os quantificadores de comprimento `em`, `ex` e assim por diante.
 
 # Sintaxe
 
 ```foles
-/* Valores específicos */
-tamanho-fonte: auto;
-tamanho-fonte: auto;
-tamanho-fonte: auto;
-tamanho-fonte: auto;
-
-        "extra-pequeno": "xx-small",
-        "muito-pequeno": "x-small",
-        "pequeno": "small",
-        "medio": "medium",
-        "médio": "medium",
-        "grande": "large",
-        "muito-grande": "x-large",
-        "extra-grande": "xx-large",
-        "gigante": "xxx-large",
+/* Valores de tamanho absoluto */
+tamanho-fonte: extra-pequeno;
+tamanho-fonte: muito-pequeno;
+tamanho-fonte: pequeno;
+tamanho-fonte: médio;
+tamanho-fonte: grande;
+tamanho-fonte: muito-grande;
+tamanho-fonte: extra-grande;
+tamanho-fonte: gigante;
 
 /* Valores de tamanho relativo */
 tamanho-fonte: maior;
