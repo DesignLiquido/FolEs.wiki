@@ -5,21 +5,13 @@ O modificador FolEs `tipo-encaixe-rolagem-mouse` define **como os pontos de ajus
 ```foles
 /* Valores específicos */
 tipo-encaixe-rolagem-mouse: nenhum;
-tipo-encaixe-rolagem-mouse: nenhum;
-tipo-encaixe-rolagem-mouse: nenhum;
-tipo-encaixe-rolagem-mouse: nenhum;
-tipo-encaixe-rolagem-mouse: nenhum;
-tipo-encaixe-rolagem-mouse: nenhum;
-
-        "nenhum": "none",
-        "horizontal": "x",
-        "vertical": "y",
-        "em-bloco": "block",
-        "em-linha": "inline",
-        "ambos": "both",
-        "obrigatorio": "mandatory",
-        "obrigatório": "mandatory",
-        "proximidade": "proximity",
+tipo-encaixe-rolagem-mouse: horizontal;
+tipo-encaixe-rolagem-mouse: vertical;
+tipo-encaixe-rolagem-mouse: em-bloco;
+tipo-encaixe-rolagem-mouse: em-linha;
+tipo-encaixe-rolagem-mouse: ambos;
+tipo-encaixe-rolagem-mouse: obrigatório;
+tipo-encaixe-rolagem-mouse: proximidade;
 
 /* Valores globais */
 tipo-encaixe-rolagem-mouse: herdar;
