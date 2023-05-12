@@ -1,4 +1,4 @@
-O modificador FolEs `vazamento-em-linha` define **o que é exibido** quando o conteúdo **ultrapassa** as bordas inicial e final do bloco de uma caixa. Isso pode ser **nada**, uma **barra de rolagem** ou **o conteúdo excedente**.
+O modificador FolEs `vazamento-em-linha` define **o que é exibido** quando o conteúdo **ultrapassa** as bordas inicial e final de um elemento do tipo alinhado. Isso pode ser **nada**, uma **barra de rolagem** ou **o conteúdo excedente**.
 
 # Sintaxe
 
