@@ -1,4 +1,4 @@
-O modificador FolEs `variação-fonte-maiúscula` controla o uso de glifos alternativos para letras maiúsculas.
+O modificador FolEs `variação-fonte-maiúscula` controla o uso de glifos alternativos **para letras maiúsculas**.
 
 Quando uma determinada fonte inclui glifos de letras maiúsculas de vários tamanhos diferentes, essa propriedade seleciona os mais apropriados. Se os glifos em maiúsculas pequenas não estiverem disponíveis, eles serão renderizados usando glifos em maiúsculas pequenas. Se não estiverem presentes, o navegador os sintetiza a partir dos glifos maiúsculos.
 
