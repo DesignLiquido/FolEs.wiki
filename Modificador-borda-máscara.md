@@ -31,12 +31,12 @@ Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `modo-borda-máscara`;
-* `início-borda-máscara`;
-* `repetição-borda-máscara`;
-* `fatiar-borda-máscara`;
-* `origem-borda-máscara`;
-* `largura-borda-máscara`;
+* [`modo-borda-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modo-borda-m%C3%A1scara);
+* [`início-borda-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-in%C3%ADcio-borda-m%C3%A1scara);
+* [`repetição-borda-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-repeti%C3%A7%C3%A3o-borda-m%C3%A1scara);
+* [`fatiar-borda-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-fatiar-borda-m%C3%A1scara);
+* [`origem-borda-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-origem-borda-m%C3%A1scara);
+* [`largura-borda-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-borda-m%C3%A1scara);
 
 # Tradução para CSS
 
