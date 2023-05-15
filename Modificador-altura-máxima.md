@@ -1,4 +1,4 @@
-O modificador FolEs `altura-máxima` define a altura máxima de um elemento. Dessa forma, o valor da propriedade `altura` nunca será maior do que o valor especificado para esse modificador.
+O modificador FolEs `altura-máxima` define **a altura máxima de um elemento**. Dessa forma, o valor da propriedade [`altura`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-altura) nunca será maior do que o valor especificado para esse modificador.
 
 # Sintaxe
 
