@@ -1,4 +1,4 @@
-O modificador FolEs `agrupar-vazamento` se aplica a elementos do tipo [em-linha](https://developer.mozilla.org/en-US/docs/Web/CSS/display), definindo se o navegador deve ou não inserir quebras de linha em uma string para evitar que o texto transborde.
+O modificador FolEs `agrupar-vazamento` se aplica a elementos do tipo [em-linha](https://developer.mozilla.org/en-US/docs/Web/CSS/display), definindo **se o navegador deve ou não inserir quebras de linha em uma string** para evitar que o texto transborde.
 
 # Sintaxe
 
