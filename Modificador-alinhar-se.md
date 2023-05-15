@@ -1,4 +1,6 @@
-O modificador FolEs `alinhar-se` substitui o valor de `alinhar-itens` de um elemento com a exibição em grade ou flexível. No tipo [grade](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Grid_Layout), o modificador alinha o elemento dentro de sua própria área. No tipo [flexbox](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Flexible_Box_Layout), o elemento é alinhado no [Eixo Cruzado](https://developer.mozilla.org/en-US/docs/Glossary/Cross_Axis).
+O modificador FolEs `alinhar-se` substitui o valor de [`alinhar-itens`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-alinhar-itens) de um elemento com a exibição em grade ou flexível. 
+
+No tipo [grade](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Grid_Layout), o modificador alinha o elemento dentro de sua própria área. No tipo [flexbox](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Flexible_Box_Layout), o elemento é alinhado no [Eixo Cruzado](https://developer.mozilla.org/en-US/docs/Glossary/Cross_Axis).
 
 # Sintaxe
 
