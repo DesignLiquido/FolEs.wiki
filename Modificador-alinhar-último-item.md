@@ -12,7 +12,6 @@ alinhar-último-item: direita;
 alinhar-último-item: centro;
 alinhar-último-item: justificar;
 
-
 /* Valores globais */
 alinhar-último-item: herdar;
 alinhar-último-item: inicial;
