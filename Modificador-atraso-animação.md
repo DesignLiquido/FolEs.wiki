@@ -1,4 +1,4 @@
-O modificador FolEs `atraso-animação` especifica a quantidade de tempo de espera para um elemento antes de começar a executar uma determinada animação. A execução pode começar mais tarde, desde o início ou no meio da animação.
+O modificador FolEs `atraso-animação` especifica **a quantidade de tempo de espera** para um elemento antes de começar a executar uma determinada animação. A execução pode começar mais tarde, desde o início ou no meio da animação.
 
 # Sintaxe
 
