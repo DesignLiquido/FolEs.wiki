@@ -1,4 +1,6 @@
-O modificador FolEs `ajustar-objeto` especifica como o conteúdo de um elemento substituído **deve ser ajustado à caixa** estabelecida pela altura e largura usadas.
+O modificador FolEs `ajustar-objeto` define como o conteúdo de um [elemento substituído](https://developer.mozilla.org/en-US/docs/Web/CSS/Replaced_element), como uma [imagem](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img) ou um [vídeo](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video) deve ser **redimensionado para caber em seu contêiner**.
+ 
+Você pode alterar o alinhamento do conteúdo do elemento substituído dentro da caixa do elemento usando a propriedade [`posição-objeto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-objeto).
 
 # Sintaxe
 
@@ -20,4 +22,4 @@ ajustar-objeto: desarmar;
 
 # Tradução para CSS
 
-`ajustar-objeto` é traduzido para [`object-fit`](https://developer.mozilla.org/pt-BR/docs/Web/CSS/object-fit).
+`ajustar-objeto` é traduzido para [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit).
