@@ -1,4 +1,6 @@
-O modificador FolEs `altura-linha` define a altura das linhas de um elemento. O modificador é comumente usado para definir a distância entre as linhas de um texto. Em elementos de nível de bloco, a propriedade especifica a altura mínima das linhas dentro do elemento. Em elementos com exibição em linha não [substituídos](https://developer.mozilla.org/en-US/docs/Web/CSS/Replaced_element), a propriedade especifica a altura que é usada para calcular a altura da caixa de linha.
+O modificador FolEs `altura-linha` define **a altura das linhas** de um elemento. O modificador é comumente usado para definir **a distância entre as linhas de um texto**. 
+
+Em elementos de nível de bloco, a propriedade especifica a altura mínima das linhas dentro do elemento. Em elementos com exibição em linha não [substituídos](https://developer.mozilla.org/en-US/docs/Web/CSS/Replaced_element), a propriedade especifica a altura que é usada para calcular a altura da caixa de linha.
 
 # Sintaxe
 
