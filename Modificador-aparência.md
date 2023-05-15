@@ -1,4 +1,4 @@
-O modificador FolEs `aparência` é utilizado para controlar a aparência nativa da interface do usuário, que é baseada no tema do sistema operacional.
+O modificador FolEs `aparência` é utilizado **para controlar a aparência nativa da interface do usuário**, que é baseada no tema do sistema operacional.
 
 # Sintaxe
 
@@ -20,8 +20,8 @@ aparência: apertar-botão;
 aparência: rádio;
 aparência: campo-busca;
 aparência: deslizar-horizontal;
-aparência: botão-quadrado";
-aparência: área-texto";
+aparência: botão-quadrado;
+aparência: área-texto;
 
 /* Valores globais */
 aparência: herdar;
