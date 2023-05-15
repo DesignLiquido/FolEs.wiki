@@ -1,4 +1,4 @@
-O modificador FolEs `alinhar-conteúdo` define a distribuição entre e ao redor dos items do conteúdo do eixo transversal de uma [flexbox](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Flexible_Box_Layout) ou do eixo de bloco de uma [grade](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Grid_Layout).
+O modificador FolEs `alinhar-conteúdo` define a distribuição **entre e ao redor dos itens** do conteúdo do **eixo transversal** de uma [flexbox](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Flexible_Box_Layout) ou do **eixo de bloco** de uma [grade](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Grid_Layout).
 
 # Sintaxe
 
@@ -14,23 +14,16 @@ alinhar-conteúdo: flex-fim;    /* Empacota itens flex no final */
 /* Alinhamento normal */
 alinhar-conteúdo: normal;
 
-/* Alinhamento usando linha-base */
+/* Alinhamento a partir da linha de base */
 alinhar-conteúdo: linha-base;
-alinhar-conteúdo: primeiro linha-base;
-alinhar-conteúdo: último linha-base;
+alinhar-conteúdo: primeira linha-base;
+alinhar-conteúdo: última linha-base;
 
 /* Alinhamento distribuído */
-alinhar-conteúdo: espaço-entre; /* Distribua os itens uniformemente
-                                  O primeiro item está nivelado com o início,
-                                  o último está nivelado com o final */
-alinhar-conteúdo: espaço-ao-redor;  /* Distribua os itens uniformemente
-                                  Os itens têm um espaço de metade do tamanho
-                                  em qualquer extremidade */
-alinhar-conteúdo: espaço-uniforme;  /* Distribua os itens uniformemente
-                                  Os itens têm espaço igual ao seu redor */
-alinhar-conteúdo: esticar;       /* Distribua os itens uniformemente
-                                  Esticar itens de tamanho 'automático' para caber
-                                  no contêiner */
+alinhar-conteúdo: espaço-entre; 
+alinhar-conteúdo: espaço-ao-redor; 
+alinhar-conteúdo: espaço-uniforme;  
+alinhar-conteúdo: esticar;      
 
 /* Alinhamento com vazamento */
 alinhar-conteúdo: seguro centro;
