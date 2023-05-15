@@ -1,4 +1,4 @@
-O modificador FolEs `borda` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) para definir os valores das propriedades da borda de um elemento. 
+O modificador FolEs `borda` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) para definir **todos os valores das propriedades de borda** de um elemento utilizando apenas uma propriedade. 
 
 # Sintaxe
 
