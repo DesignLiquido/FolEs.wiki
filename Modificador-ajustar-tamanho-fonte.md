@@ -1,10 +1,12 @@
-O modificador FolEs `ajustar-tamanho-fonte` define o tamanho das letras minúsculas em relação ao valor especificado na propriedade `tamanho-fonte` (que define o tamanho das letras maiúsculas).
+O modificador FolEs `ajustar-tamanho-fonte` define **o tamanho das letras minúsculas** em relação ao valor especificado na propriedade [`tamanho-fonte`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-fonte) (que define o tamanho das letras maiúsculas).
 
 # Sintaxe
 
 ```foles
 /* Valores específicos */
 ajustar-tamanho-fonte: nenhum;       /* Utiliza o valor especificado em tamanho-fonte */
+
+/* Valores numéricos */
 ajustar-tamanho-fonte: 0.5;      /* Letras minúsculas terão metade do valor especificado em tamanho-fonte */
 
 /* Valores globais */
