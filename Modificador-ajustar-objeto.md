@@ -1,6 +1,6 @@
-O modificador FolEs `ajustar-objeto` define como o conteúdo de um [elemento substituído](https://developer.mozilla.org/en-US/docs/Web/CSS/Replaced_element), como uma [imagem](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img) ou um [vídeo](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video) deve ser **redimensionado para caber em seu contêiner**.
+O modificador FolEs `ajustar-objeto` define como o conteúdo de um [elemento substituído](https://developer.mozilla.org/en-US/docs/Web/CSS/Replaced_element), como uma [imagem](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img) ou um [vídeo](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video), deve ser **redimensionado para caber em seu contêiner**.
  
-Você pode alterar o alinhamento do conteúdo do elemento substituído dentro da caixa do elemento usando a propriedade [`posição-objeto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-objeto).
+Você pode alterar o alinhamento do conteúdo do elemento substituído usando a propriedade [`posição-objeto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-objeto).
 
 # Sintaxe
 
