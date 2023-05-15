@@ -18,9 +18,9 @@ borda-inferior: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `largura-borda-inferior`;
-* `estilo-borda-inferior`;
-* `cor-borda-inferior`;
+* [`largura-borda-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-borda-inferior);
+* [`estilo-borda-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-inferior);
+* [`cor-borda-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-inferior);
 
 
 # Tradução para CSS
