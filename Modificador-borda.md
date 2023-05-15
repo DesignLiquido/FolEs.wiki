@@ -27,8 +27,8 @@ borda: desarmar;
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `largura-borda`;
-* `estilo-borda`;
-* `cor-borda`;
+* [`estilo-borda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda);
+* [`cor-borda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda);
 
 # Tradução para CSS
 
