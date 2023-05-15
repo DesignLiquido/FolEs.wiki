@@ -1,4 +1,4 @@
-O modificador FolEs `agrupar-palavra` define se as quebras de linha aparecem sempre que o texto transbordaria de sua caixa de conteúdo.
+O modificador FolEs `agrupar-palavra` define **se as quebras de linha aparecem ou não** nos casos em que o texto transborda de sua caixa de conteúdo.
 
 # Sintaxe
 
