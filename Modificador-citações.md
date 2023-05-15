@@ -1,4 +1,4 @@
-O modificador FolEs `citações` define como o navegador deve renderizar as citações destacadas entre aspas. Para que as aspas sejam adicionadas, a propriedade `conteúdo` deve possuir um dos valores: `abrir-aspas` ou `fechar-aspas`.
+O modificador FolEs `citações` define **como o navegador deve renderizar as citações destacadas entre aspas**. Para que as aspas sejam adicionadas, a propriedade `conteúdo` deve possuir um dos valores: `abrir-aspas` ou `fechar-aspas`.
 
 
 # Sintaxe
