@@ -1,4 +1,4 @@
-O modificador FolEs `borda-direita` define todas as propriedades da [borda](https://developer.mozilla.org/en-US/docs/Web/CSS/border) direita de um elemento.
+O modificador FolEs `borda-direita` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que define todas as propriedades da [borda](https://developer.mozilla.org/en-US/docs/Web/CSS/border) direita de um elemento.
 
 # Sintaxe
 
