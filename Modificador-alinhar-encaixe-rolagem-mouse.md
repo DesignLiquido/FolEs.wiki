@@ -7,7 +7,7 @@ Os dois valores especificam o alinhamento de encaixe no eixo do bloco e no eixo 
 ```foles
 /* Valores específicos */
 alinhar-encaixe-rolagem-mouse: nenhum;
-alinhar-encaixe-rolagem-mouse: inicio fim; /* quando dois valores definidos, sendo o primeiro o bloco, o segundo em linha */
+alinhar-encaixe-rolagem-mouse: inicio fim; /* dois valores definidos: sendo o primeiro o bloco e o segundo em linha */
 alinhar-encaixe-rolagem-mouse: centro;
 
 /* Valores globais */
