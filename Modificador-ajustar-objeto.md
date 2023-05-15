@@ -1,4 +1,4 @@
-O modificador FolEs `ajustar-objeto` especifica como o conteúdo de um elemento substituído deve ser ajustado à caixa estabelecida pela altura e largura usadas.
+O modificador FolEs `ajustar-objeto` especifica como o conteúdo de um elemento substituído **deve ser ajustado à caixa** estabelecida pela altura e largura usadas.
 
 # Sintaxe
 
