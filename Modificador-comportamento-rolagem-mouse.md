@@ -19,8 +19,8 @@ comportamento-rolagem-mouse: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `comportamento-horizontal-rolagem-mouse`;
-* `comportamento-vertical-rolagem-mouse`;
+* [`comportamento-horizontal-rolagem-mouse`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-comportamento-horizontal-rolagem-mouse);
+* [`comportamento-vertical-rolagem-mouse`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-comportamento-vertical-rolagem-mouse);
 
 # Tradução para CSS
 
