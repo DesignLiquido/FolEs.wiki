@@ -1,4 +1,4 @@
-O modificador FolEs `borda-esquerda` define todas as propriedades da [borda](https://developer.mozilla.org/en-US/docs/Web/CSS/border) esquerda de um elemento.
+O modificador FolEs `borda-esquerda` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que define todas as propriedades da [borda](https://developer.mozilla.org/en-US/docs/Web/CSS/border) esquerda de um elemento.
 
 # Sintaxe
 
