@@ -1,4 +1,4 @@
-O modificador FolEs `espaço-borda` define a distância entre as bordas das células adjacentes em uma [tabela](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table). Essa propriedade se aplica somente quando a propriedade `recolher-borda` possui o valor `separar`.
+O modificador FolEs `espaço-borda` define a distância entre as bordas das células adjacentes em uma [tabela](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table). Essa propriedade se aplica somente quando a propriedade [`recolher-borda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recolher-borda) possui o valor `separar`.
 
 # Sintaxe
 
