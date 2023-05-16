@@ -35,10 +35,10 @@ estilo-borda: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `estilo-borda-superior`;
-* `estilo-borda-esquerda`;
-* `estilo-borda-direita`;
-* `estilo-borda-inferior`;
+* [`estilo-borda-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-superior);
+* [`estilo-borda-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-esquerda);
+* [`estilo-borda-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-direita);
+* [`estilo-borda-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-inferior);
 
 # Tradução para CSS
 
