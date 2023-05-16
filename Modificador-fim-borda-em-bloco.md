@@ -19,9 +19,9 @@ fim-borda-em-bloco: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `cor-fim-borda-em-bloco`;
-* `estilo-fim-borda-em-bloco`;
-* `largura-fim-borda-em-bloco`;
+* [`cor-fim-borda-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-fim-borda-em-bloco);
+* [`estilo-fim-borda-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-fim-borda-em-bloco);
+* [`largura-fim-borda-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-fim-borda-em-bloco);
 
 # Tradução para CSS
 
