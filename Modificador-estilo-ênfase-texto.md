@@ -1,4 +1,4 @@
-O modificador FolEs `estilo-ênfase-texto` define a aparência das marcas de ênfase. Ele também pode ser definido e redefinido usando a propriedade de atribuição abreviada `ênfase-texto`.
+O modificador FolEs `estilo-ênfase-texto` define a aparência das marcas de ênfase. Ele também pode ser definido e redefinido usando a propriedade de atribuição abreviada [`ênfase-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-%C3%AAnfase-texto).
 
 # Sintaxe
 
