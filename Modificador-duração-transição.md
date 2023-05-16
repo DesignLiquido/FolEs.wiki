@@ -1,4 +1,4 @@
-O modificador FolEs `duração-transição` define o tempo que uma animação de transição deve levar para ser concluída. Por padrão, o valor é `0s`, o que significa que nenhuma animação ocorrerá.
+O modificador FolEs `duração-transição` define **o tempo** que uma animação de transição **deve levar para ser concluída**. Por padrão, o valor é `0s`, o que significa que nenhuma animação ocorrerá.
 
 # Sintaxe
 
