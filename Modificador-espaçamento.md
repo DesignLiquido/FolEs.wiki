@@ -34,8 +34,8 @@ espaçamento: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `espaçamento-linhas`;
-* `espaçamento-colunas`;
+* [`espaçamento-linhas`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-espa%C3%A7amento-linhas);
+* [`espaçamento-coluna`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-espa%C3%A7amento-coluna);
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
