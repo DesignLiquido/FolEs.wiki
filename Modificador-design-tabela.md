@@ -1,4 +1,4 @@
-O modificador FolEs `design-tabela` define o algoritmo usado para dispor as células, linhas e colunas de uma [tabela](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table).
+O modificador FolEs `design-tabela` define o algoritmo usado **para dispor as células, linhas e colunas** de uma [tabela](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table).
 
 # Sintaxe
 
