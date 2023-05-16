@@ -1,4 +1,4 @@
-O modificador FolEs `esquema-cor` permite que um elemento indique em quais esquemas de cores ele pode ser renderizado.
+O modificador FolEs `esquema-cor` permite que um elemento indique **em quais esquemas de cores** ele pode ser renderizado.
 
 Escolhas comuns para esquemas de cores do sistema operacional são "claro" e "escuro" ou "modo diurno" e "modo noturno". Quando um usuário seleciona um desses esquemas de cores, o sistema operacional faz ajustes na interface do usuário. Isso inclui controles de formulário, barras de rolagem e os valores usados ​​das cores do sistema CSS.
 
