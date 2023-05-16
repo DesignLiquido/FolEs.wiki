@@ -19,9 +19,9 @@ fim-borda-em-linha: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `cor-fim-borda-em-linha`;
-* `estilo-fim-borda-em-linha`;
-* `largura-fim-borda-em-linha`;
+* [`cor-fim-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-em-linha);
+* [`estilo-fim-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-em-linha);
+* [`largura-fim-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-borda-em-linha);
 
 # Tradução para CSS
 
