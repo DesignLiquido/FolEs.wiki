@@ -1,4 +1,4 @@
-O modificador FolEs `deslocamento-texto-sublinhado` define a distância de deslocamento de uma linha de decoração de texto sublinhada (aplicada usando a propriedade `decoração-texto`) de sua posição original.
+O modificador FolEs `deslocamento-texto-sublinhado` define a distância de deslocamento de uma linha de decoração de texto sublinhada (aplicada usando a propriedade [`decoração-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-decora%C3%A7%C3%A3o-texto)) de sua posição original.
 
 # Sintaxe
 
