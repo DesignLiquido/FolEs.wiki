@@ -1,4 +1,4 @@
-O modificador FolEs `escala` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que permite especificar **transformações de escala** individualmente e independentemente da propriedade `transformar`. Isso mapeia melhor o uso típico da interface do usuário e evita a necessidade de lembrar a ordem exata das funções de transformação a serem especificadas no valor da propriedade `transformar`.
+O modificador FolEs `escala` é uma propriedade que permite especificar **transformações de escala** individualmente e independentemente da propriedade `transformar`. Isso mapeia melhor o uso típico da interface do usuário e evita a necessidade de lembrar a ordem exata das funções de transformação a serem especificadas no valor da propriedade `transformar`.
 
 # Sintaxe
 
