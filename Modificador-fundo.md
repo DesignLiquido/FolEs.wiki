@@ -26,14 +26,14 @@ fundo: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `fixar-fundo`;
-* `recortar-fundo`;
-* `cor-fundo`;
-* `imagem-fundo`;
-* `origem-fundo`;
-* `posição-fundo`;
-* `repetir-fundo`;
-* `tamanho-fundo`;
+* [`fixar-fundo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-fixar-fundo);
+* [`recortar-fundo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recortar-fundo);
+* [`cor-fundo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-fundo);
+* [`imagem-fundo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-imagem-fundo);
+* [`origem-fundo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-origem-fundo);
+* [`posição-fundo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posição-fundo);
+* [`repetir-fundo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-repetir-fundo);
+* [`tamanho-fundo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-fundo);
 
 # Tradução para CSS
 
