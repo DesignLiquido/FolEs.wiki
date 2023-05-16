@@ -1,4 +1,4 @@
-O modificador FolEs `cor` define o [valor da cor de primeiro plano do texto](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value) e [das decorações de texto](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration) de um elemento.
+O modificador FolEs `cor` define o valor da [cor](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value) de primeiro plano do texto e das [decorações de texto](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration) de um elemento.
 
 # Sintaxe
 
