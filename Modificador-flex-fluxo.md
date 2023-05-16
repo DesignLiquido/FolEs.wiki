@@ -30,8 +30,8 @@ flex-fluxo: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `flex-direção`;
-* `flex-agrupar`;
+* [`flex-direção`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-flex-dire%C3%A7%C3%A3o);
+* [`flex-agrupar`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-flex-agrupar);
 
 # Tradução para CSS
 
