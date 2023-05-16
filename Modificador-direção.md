@@ -1,4 +1,4 @@
-O modificador FolEs `direção` define a direção do **texto**, das **colunas de uma tabela** ou de um **conteúdo vazado na direção horizontal**. 
+O modificador FolEs `direção` define **a direção do texto**, das **colunas de uma tabela** ou de um **conteúdo vazado na direção horizontal**. 
 
 O valor `direita-esquerda` se aplica aos idiomas escritos da direita para a esquerda (como hebraico ou árabe). 
 
