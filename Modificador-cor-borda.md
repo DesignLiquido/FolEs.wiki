@@ -26,10 +26,10 @@ cor-borda: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `cor-borda-superior`;
-* `cor-borda-direita`;
-* `cor-borda-inferior`;
-* `cor-borda-esquerda`;
+* [`cor-borda-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-superior);
+* [`cor-borda-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-direita);
+* [`cor-borda-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-inferior);
+* [`cor-borda-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-esquerda);
 
 # Tradução para CSS
 
