@@ -1,4 +1,5 @@
-O modificador FolEs `decoração-estilo-texto` define o estilo das linhas especificadas na propriedade `decoração-linha-texto`.
+O modificador FolEs `decoração-estilo-texto` define o estilo das linhas especificadas na propriedade [`decoração-linha-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-decora%C3%A7%C3%A3o-linha-texto).
+
 # Sintaxe
 
 ```foles
