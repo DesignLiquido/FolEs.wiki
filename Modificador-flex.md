@@ -36,9 +36,9 @@ flex: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `flex-crescimento`;
-* `flex-comprimento`;
-* `flex-reduzir`;
+* [`flex-crescimento`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-flex-crescimento);
+* [`flex-comprimento`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-flex-comprimento);
+* [`flex-reduzir`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-flex-reduzir);
 
 # Tradução para CSS
 
