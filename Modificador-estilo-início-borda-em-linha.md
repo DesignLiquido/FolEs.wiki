@@ -1,4 +1,4 @@
-O modificador FolEs `estilo-início-borda-em-linha` define o estilo do início da borda alinhada de um elemento, que mapeia para um estilo de borda física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto.
+O modificador FolEs `estilo-início-borda-em-linha` define **o estilo do início da borda alinhada de um elemento**, que mapeia para um estilo de borda física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto.
 
 # Sintaxe
 
