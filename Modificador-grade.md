@@ -18,9 +18,9 @@ grade: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `tamanho-colunas-em-grade`;
-* `tamanho-linhas-em-grade`;
-* `fluxo-em-grade`;
+* [`tamanho-colunas-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-colunas-em-grade);
+* [`tamanho-linhas-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-colunas-em-grade);
+* [`fluxo-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-fluxo-em-grade);
 * `modelo-colunas-em-grade`;
 * `modelo-linhas-em-grade`;
 * `modelo-geral-em-grade`;
