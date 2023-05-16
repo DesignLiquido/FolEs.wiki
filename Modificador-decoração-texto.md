@@ -23,10 +23,10 @@ Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `decoração-cor-texto `;
-* `decoração-linha-texto`;
-* `decoração-estilo-texto`;
-* `decoração-espessura-texto`;
+* [`decoração-cor-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-decora%C3%A7%C3%A3o-cor-texto);
+* [`decoração-linha-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-decora%C3%A7%C3%A3o-linha-texto);
+* [`decoração-estilo-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-decora%C3%A7%C3%A3o-estilo-texto);
+* [`decoração-espessura-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-decora%C3%A7%C3%A3o-espessura-texto);
 
 # Tradução para CSS
 
