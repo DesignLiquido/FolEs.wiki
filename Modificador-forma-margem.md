@@ -1,4 +1,4 @@
-O modificador FolEs `forma-margem` define uma margem para uma forma CSS criada usando a propriedade `forma-externa`.
+O modificador FolEs `forma-margem` define uma margem para uma forma CSS criada usando a propriedade [`forma-externa`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-forma-externa).
 
 # Sintaxe
 
