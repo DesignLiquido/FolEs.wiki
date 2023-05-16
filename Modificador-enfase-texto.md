@@ -27,8 +27,8 @@ O modificador FolEs `ênfase-texto` é uma propriedade de [atribuição abreviad
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `estilo-ênfase-texto`;
-* `cor-ênfase-texto`;
+* [`estilo-ênfase-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-%C3%AAnfase-texto);
+* [`cor-ênfase-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-%C3%AAnfase-texto);
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
