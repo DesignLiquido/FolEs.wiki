@@ -52,13 +52,13 @@ fonte: desarmar;
 ```
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `fonte-texto`;
-* `tamanho-fonte`;
-* `esticar-fonte`;
-* `estilo-fonte`;
-* `variação-fonte`;
-* `espessura-fonte`;
-* `altura-linha`;
+* [`fonte-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-fonte-texto);
+* [`tamanho-fonte`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-fonte);
+* [`esticar-fonte`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-esticar-fonte);
+* [`estilo-fonte`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-fonte);
+* [`variação-fonte`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-variação-fonte);
+* [`espessura-fonte`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-espessura-fonte);
+* [`altura-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-altura-linha);
 
 # Tradução para CSS
 
