@@ -22,8 +22,8 @@ margem-em-linha: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `início-margem-em-linha`;
-* `margem-em-linha-fim`;
+* [`início-margem-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-in%C3%ADcio-margem-em-linha);
+* [`margem-em-linha-fim`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-margem-em-linha-fim).
 
 # Tradução para CSS
 
