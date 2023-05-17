@@ -1,4 +1,4 @@
-O modificador FolEs `largura-fim-borda-em-linha` define a largura do final da borda de um elemento alinhado, que mapeia para uma largura de borda física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto. 
+O modificador FolEs `largura-fim-borda-em-linha` define **a largura do final da borda de um elemento alinhado**, que mapeia para uma largura de borda física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto. 
 
 # Sintaxe
 
