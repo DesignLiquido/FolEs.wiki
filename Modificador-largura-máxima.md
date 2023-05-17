@@ -1,4 +1,4 @@
-O modificador FolEs `largura-máxima` define a largura máxima de um elemento. Isso evita que o [valor usado](https://developer.mozilla.org/en-US/docs/Web/CSS/used_value) da propriedade `largura` fique maior que o valor especificado nesse modificador.
+O modificador FolEs `largura-máxima` define a largura máxima de um elemento. Isso evita que o [valor usado](https://developer.mozilla.org/en-US/docs/Web/CSS/used_value) da propriedade [`largura`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura) fique maior que o valor especificado nesse modificador.
 
 
 # Sintaxe
