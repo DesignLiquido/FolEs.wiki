@@ -1,4 +1,4 @@
-O modificador FolEs `linha-em-grade` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que especifica o tamanho e a localização de um item de grade dentro de uma [linha de grade](https://developer.mozilla.org/en-US/docs/Glossary/Grid_Row), contribuindo com uma linha, uma extensão ou nada (automático) para seu posicionamento.
+O modificador FolEs `linha-em-grade` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que **especifica o tamanho e a localização de um item** de grade dentro de uma [linha de grade](https://developer.mozilla.org/en-US/docs/Glossary/Grid_Row), contribuindo com uma linha, uma extensão ou nada (automático) para seu posicionamento.
 
 # Sintaxe
 
