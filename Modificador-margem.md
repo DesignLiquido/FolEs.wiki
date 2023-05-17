@@ -34,4 +34,4 @@ Esta propriedade é um atalho para as seguintes propriedades FolEs:
 
 # Tradução para CSS
 
-`margem` é traduzido para [`border`](https://developer.mozilla.org/en-US/docs/Web/CSS/border).
+`margem` é traduzido para [`margin`](https://developer.mozilla.org/en-US/docs/Web/CSS/margin).
