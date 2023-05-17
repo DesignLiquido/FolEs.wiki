@@ -1,4 +1,4 @@
-O modificador FolEs `limite-forma-imagem` define o limite do canal alfa usado para extrair a forma usando uma imagem como valor da propriedade `forma-externa`.
+O modificador FolEs `limite-forma-imagem` define o limite do canal alfa usado para extrair a forma usando uma imagem como valor da propriedade [`forma-externa`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-forma-externa).
  
 # Sintaxe
 
