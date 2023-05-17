@@ -1,4 +1,4 @@
-O modificador FolEs `índice-z` define **a ordem de aparição um elemento** quando esse sobrepõe seus descendentes ou outros elementos flexíveis. Elementos com um índice-z maior **cobrem** aqueles com um índice-z menor.
+O modificador FolEs `índice-z` define **a ordem de aparição um elemento** quando esse sobrepõe seus descendentes ou outros elementos flexíveis. Elementos com um _índice-z_ maior **cobrem** aqueles com um _índice-z_ menor.
 
 # Sintaxe
 
