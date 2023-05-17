@@ -31,6 +31,12 @@ inserção: reverter-camada;
 inserção: desarmar;
 
 ```
+# Atribuição Abreviada
+Esta propriedade é um atalho para as seguintes propriedades FolEs:
+* [`posição-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-superior);
+* [`posição-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-direita);
+* [`posição-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-inferior);
+* [`posição-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-esquerda## ).
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
