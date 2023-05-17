@@ -1,4 +1,4 @@
-O modificador FolEs `modo-mescla` define como o conteúdo de um elemento deve ser mesclado com o conteúdo do elemento pai e o plano de fundo.
+O modificador FolEs `modo-mescla` define **como** o conteúdo de um elemento **deve ser mesclado com o conteúdo do elemento pai e o plano de fundo**.
 
 # Sintaxe
 
