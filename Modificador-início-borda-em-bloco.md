@@ -23,9 +23,9 @@ início-borda-em-bloco: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `cor-início-borda-em-bloco`;
-* `estilo-início-borda-em-bloco`;
-* `largura-início-borda-em-bloco`;
+* [`cor-início-borda-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-in%C3%ADcio-borda-em-bloco);
+* [`estilo-início-borda-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-in%C3%ADcio-borda-em-bloco);
+* [`largura-início-borda-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-in%C3%ADcio-borda-em-bloco).
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
