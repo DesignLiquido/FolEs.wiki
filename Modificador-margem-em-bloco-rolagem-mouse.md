@@ -1,4 +1,4 @@
-O modificador FolEs `margem-em-bloco-rolagem-mouse`  é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que define as margens de rolagem de um elemento na dimensão do bloco.
+O modificador FolEs `margem-em-bloco-rolagem-mouse`  é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) **que define as margens de rolagem de um elemento** na dimensão do bloco.
 
 # Sintaxe
 
