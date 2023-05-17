@@ -1,4 +1,4 @@
-O modificador FolEs `incrementar-contador` aumenta ou diminui o valor de um [contador](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Counter_Styles/Using_CSS_counters) em um determinado valor.
+O modificador FolEs `incrementar-contador` **aumenta ou diminui** o valor de um [contador](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Counter_Styles/Using_CSS_counters).
 
 # Sintaxe
 
