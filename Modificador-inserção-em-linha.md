@@ -26,8 +26,8 @@ inserção-em-linha: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `início-inserção-em-linha`;
-* `inserção-em-linha-fim`;
+* [`início-inserção-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-in%C3%ADcio-inser%C3%A7%C3%A3o-em-linha);
+* [`inserção-em-linha-fim`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-inser%C3%A7%C3%A3o-em-linha-fim).
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
