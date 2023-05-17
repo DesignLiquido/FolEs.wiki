@@ -1,4 +1,4 @@
-O modificador FolEs `largura-fim-borda-em-bloco` define a largura do final da borda do bloco de um elemento, que mapeia para uma largura de borda física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto. 
+O modificador FolEs `largura-fim-borda-em-bloco` define **a largura do final da borda do bloco de um elemento**, que mapeia para uma largura de borda física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto. 
 
 # Sintaxe
 
