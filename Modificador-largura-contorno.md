@@ -1,4 +1,4 @@
-O modificador FolEs `largura-contorno` define **a espessura do contorno de um elemento**. Um contorno é uma linha desenhada em torno de um elemento, fora de sua borda.
+O modificador FolEs `largura-contorno` define **a espessura do contorno de um elemento**. Um contorno é uma linha desenhada em torno de um elemento, fora de sua [borda](https://developer.mozilla.org/en-US/docs/Web/CSS/border).
 
 # Sintaxe
 
