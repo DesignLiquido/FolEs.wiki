@@ -1,4 +1,4 @@
-O modificador FolEs `justificar-itens` define o padrão da propriedade `justificar-se` para todos os itens de um bloco, dando a todos uma forma padrão de justificá-los ao longo do eixo especificado.
+O modificador FolEs `justificar-itens` define o padrão da propriedade [`justificar-se`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-justificar-se) para todos os itens de um bloco, dando a todos uma forma padrão de justificá-los ao longo do eixo especificado.
 
 
 # Sintaxe
