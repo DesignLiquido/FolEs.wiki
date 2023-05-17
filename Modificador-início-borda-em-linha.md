@@ -23,9 +23,9 @@ início-borda-em-linha: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `cor-início-borda-em-linha`;
-* `estilo-início-borda-em-linha`;
-* `largura-início-borda-em-linha`;
+* [`cor-início-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-in%C3%ADcio-borda-em-linha);
+* [`estilo-início-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-in%C3%ADcio-borda-em-linha);
+* [`largura-início-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-in%C3%ADcio-borda-em-linha).
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
