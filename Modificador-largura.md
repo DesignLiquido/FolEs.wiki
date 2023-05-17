@@ -1,4 +1,4 @@
-O modificador FolEs `largura` define a largura de um elemento. Por padrão, o modificador define a largura da [área de conteúdo](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model#content_area), mas se o valor da propriedade `tamanho-caixa` for definido como `borda-caixa`, esse modificador passa a definir a largura da [área de borda](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model#border_area) de um elemento.
+O modificador FolEs `largura` define a largura de um elemento. Por padrão, o modificador define a largura da [área de conteúdo](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model#content_area), mas se o valor da propriedade [`tamanho-caixa`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-caixa) for definido como `borda-caixa`, esse modificador passa a definir a largura da [área de borda](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model#border_area) de um elemento.
 
 
 # Sintaxe
