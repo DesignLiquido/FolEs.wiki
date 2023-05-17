@@ -18,10 +18,10 @@ margem-rolagem-mouse: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `margem-superior-rolagem-mouse`;
-* `margem-direita-rolagem-mouse`;
-* `margem-inferior-rolagem-mouse`;
-* `margem-direita-rolagem-mouse`;
+* [`margem-superior-rolagem-mouse`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-margem-superior-rolagem-mouse);
+* [`margem-direita-rolagem-mouse`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-margem-direita-rolagem-mouse);
+* [`margem-inferior-rolagem-mouse`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-margem-inferior-rolagem-mouse);
+* [`margem-esquerda-rolagem-mouse`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-margem-esquerda-rolagem-mouse).
 
 # Tradução para CSS
 
