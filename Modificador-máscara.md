@@ -54,14 +54,14 @@ máscara: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `area-mascara`;
-* `composicao-mascara`;
-* `imagem-mascara`;
-* `modo-mascara`;
-* `origem-mascara`;
-* `posicao-mascara`;
-* `repetir-mascara`;
-* `tamanho-mascara`;
+* [`area-mascara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-area-mascara);
+* [`composicao-mascara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-composi%C3%A7%C3%A3o-m%C3%A1scara);
+* [`imagem-mascara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-area-mascara);
+* [`modo-mascara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modo-m%C3%A1scara);
+* [`origem-mascara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-origem-m%C3%A1scara);
+* [`posicao-mascara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-m%C3%A1scara);
+* [`repetir-mascara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-repetir-m%C3%A1scara);
+* [`tamanho-mascara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-m%C3%A1scara).
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
