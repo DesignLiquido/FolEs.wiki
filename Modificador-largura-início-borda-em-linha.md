@@ -1,4 +1,4 @@
-O modificador FolEs `largura-início-borda-em-linha` define a largura do início da borda de um elemento alinhado, que mapeia para uma largura de borda física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto. 
+O modificador FolEs `largura-início-borda-em-linha` define **a largura do início da borda de um elemento alinhado**, que mapeia para uma largura de borda física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto. 
 
 # Sintaxe
 
