@@ -1,4 +1,4 @@
-O modificador FolEs `linhas-superiores` define o número mínimo de linhas em um contêiner de bloco que deve ser mostrado na parte superior de uma [página](https://developer.mozilla.org/en-US/docs/Web/CSS/Paged_Media), região ou [coluna](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Columns).
+O modificador FolEs `linhas-superiores` define **o número mínimo de linhas** em um contêiner de bloco **que deve ser mostrado na parte superior** de uma [página](https://developer.mozilla.org/en-US/docs/Web/CSS/Paged_Media), região ou [coluna](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Columns).
 
 # Sintaxe
 
