@@ -1,4 +1,4 @@
-O modificador FolEs `margem-em-bloco-fim` define a margem final do bloco de um elemento, que mapeia para uma margem física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto.
+O modificador FolEs `margem-em-bloco-fim` define **a margem final do bloco de um elemento**, que mapeia para uma margem física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto.
 
 # Sintaxe
 
