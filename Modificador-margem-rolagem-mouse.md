@@ -1,4 +1,4 @@
-O modificador FolEs `margem-rolagem-mouse` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que define **todas as margens de rolagem de um elemento** de uma só vez, atribuindo valores da mesma forma que a propriedade `margem`.
+O modificador FolEs `margem-rolagem-mouse` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que define **todas as margens de rolagem de um elemento** de uma só vez, atribuindo valores da mesma forma que a propriedade [`margem`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-margem).
 
 # Sintaxe
 
