@@ -1,4 +1,4 @@
-O modificador FolEs `largura-coluna` define a largura da coluna em um layout de várias colunas. O contêiner terá quantas colunas couberem sem que nenhuma delas tenha largura menor que o valor. Se a largura do contêiner for mais estreita que o valor especificado, a largura da coluna única será menor que a largura da coluna declarada.
+O modificador FolEs `largura-coluna` define **a largura da coluna em um layout de várias colunas**. O contêiner terá quantas colunas couberem sem que nenhuma delas tenha largura menor que o valor. Se a largura do contêiner for mais estreita que o valor especificado, a largura da coluna única será menor que a largura da coluna declarada.
 
 # Sintaxe
 
