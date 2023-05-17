@@ -26,8 +26,8 @@ inserção-em-bloco: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `início-inserção-em-bloco`;
-* `inserção-em-bloco-fim`;
+* [`início-inserção-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-in%C3%ADcio-inser%C3%A7%C3%A3o-em-bloco);
+* [`inserção-em-bloco-fim`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-inser%C3%A7%C3%A3o-em-bloco-fim).
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
