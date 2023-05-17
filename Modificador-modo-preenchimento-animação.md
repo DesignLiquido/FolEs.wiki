@@ -1,4 +1,4 @@
-O modificador FolEs `modo-preenchimento-animação` define como uma animação é estilizada antes e depois de sua execução.
+O modificador FolEs `modo-preenchimento-animação` define **como uma animação é estilizada** antes e depois de sua execução.
 
 # Sintaxe
 
