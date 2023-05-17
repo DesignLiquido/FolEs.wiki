@@ -27,10 +27,10 @@ margem: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `margem-superior`;
-* `margem-direita`;
-* `margem-inferior`;
-* `margem-esquerda`;
+* [`margem-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-margem-superior);
+* [`margem-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-margem-direita);
+* [`margem-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-margem-inferior);
+* [`margem-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-margem-esquerda).
 
 # Tradução para CSS
 
