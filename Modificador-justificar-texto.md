@@ -1,4 +1,4 @@
-O modificador FolEs `justificar-texto` define qual tipo de justificação deve ser aplicada ao texto quando um elemento tem a propriedade `alinhar-texto` definida com o valor `justificar`.
+O modificador FolEs `justificar-texto` define qual tipo de justificação deve ser aplicada ao texto quando um elemento tem a propriedade [`alinhar-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-alinhar-texto) definida com o valor `justificar`.
 
 
 # Sintaxe
