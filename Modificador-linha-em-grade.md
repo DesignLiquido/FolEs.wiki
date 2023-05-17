@@ -17,8 +17,8 @@ linha-em-grade: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `fim-linha-em-grade`;
-* `início-linha-em-grade`;
+* [`fim-linha-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-fim-linha-em-grade);
+* [`início-linha-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-in%C3%ADcio-linha-em-grade).
 
 # Tradução para CSS
 
