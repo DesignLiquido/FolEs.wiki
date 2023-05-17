@@ -23,8 +23,8 @@ margem-em-bloco: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `início-margem-em-bloco`;
-* `margem-em-bloco-fim`;
+* [`início-margem-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-in%C3%ADcio-margem-em-bloco);
+* [`margem-em-bloco-fim`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-margem-em-bloco-fim).
 
 # Tradução para CSS
 
