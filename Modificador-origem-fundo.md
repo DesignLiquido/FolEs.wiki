@@ -1,6 +1,6 @@
-O modificador FolEs `origem-fundo` define a origem do plano de fundo: do início da borda, dentro da borda ou dentro do preenchimento.
+O modificador FolEs `origem-fundo` define a origem do plano de fundo: do **início** da borda, **dentro da borda** ou **dentro do preenchimento**.
 
-O valor deste modificador é ignorado quando a propriedade `fixar-fundo` recebe o valor `fixo`.
+O valor deste modificador é ignorado quando a propriedade [`fixar-fundo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-fixar-fundo) recebe o valor `fixo`.
 
 # Sintaxe
 
