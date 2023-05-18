@@ -1,4 +1,4 @@
-O modificador FolEs `ordenar` define a ordem de disposição de um item em um contêiner flexível ou em grade. Os itens em um contêiner são classificados por valor crescente e, em seguida, pela ordem do código-fonte.
+O modificador FolEs `ordenar` define **a ordem de disposição de um item** em um contêiner **flexível** ou **em grade**. Os itens em um contêiner são classificados por valor crescente e, em seguida, pela ordem do código-fonte.
 
 # Sintaxe
 
