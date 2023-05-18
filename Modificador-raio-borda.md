@@ -32,10 +32,10 @@ raio-borda: desarmar;
 ```
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `raio-direito-borda-superior`;
-* `raio-esquerdo-borda-superior`;
-* `raio-direito-borda-inferior`;
-* `raio-esquerdo-borda-inferior`;
+* [`raio-direito-borda-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-raio-direito-borda-superior);
+* [`raio-esquerdo-borda-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-raio-esquerdo-borda-superior);
+* [`raio-direito-borda-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-raio-direito-borda-inferior);
+* [`raio-esquerdo-borda-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-raio-esquerdo-borda-inferior).
 
 # Tradução para CSS
 
