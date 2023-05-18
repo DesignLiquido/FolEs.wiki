@@ -2,7 +2,7 @@ O modificador FolEs `reiniciar-contador` redefine um [contador CSS](https://deve
 
 Os contadores normais têm um valor inicial padrão de 0. Os contadores invertidos destinam-se a contagem regressiva e têm um valor inicial padrão definido para o número de elementos no nível atual. 
 
-O valor de um contador é aumentado ou diminuído usando a propriedade `incrementar-contador`, e o valor de um contador existente pode ser definido usando a propriedade `definir-contador`.
+O valor de um contador é aumentado ou diminuído usando a propriedade [`incrementar-contador`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-incrementar-contador), e o valor de um contador existente pode ser definido usando a propriedade [`definir-contador`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-definir-contador).
 
 # Sintaxe
 
