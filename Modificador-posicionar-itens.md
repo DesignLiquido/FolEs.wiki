@@ -1,4 +1,4 @@
-O modificador FolEs `posicionar-itens` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que permite **alinhar os itens ao longo das direções de bloco e linha de uma só vez** (ou seja, as propriedades `alinhar-itens` e `justificar-itens`) em um sistema de layout relevante, como [Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) ou [Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout) .
+O modificador FolEs `posicionar-itens` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que permite **alinhar os itens ao longo das direções de bloco e linha de uma só vez** (ou seja, as propriedades [`alinhar-itens`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-alinhar-itens) e [`justificar-itens`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-justificar-itens)) em um sistema de layout relevante, como [Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) ou [Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout) .
 
 # Sintaxe
 
@@ -33,8 +33,8 @@ posicionar-itens: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `alinhar-itens`
-* `justificar-itens`
+* [`alinhar-itens`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-alinhar-itens);
+* [`justificar-itens`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-justificar-itens).
 
 # Tradução para CSS
 
