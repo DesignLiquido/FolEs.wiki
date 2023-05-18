@@ -1,4 +1,4 @@
-O modificador FolEs `posicionar-conteúdo` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que permite **alinhar o conteúdo ao longo das direções de bloco e linha de uma só vez** (ou seja, as propriedades `alinhar-conteúdo` e `justificar-conteúdo`) em um sistema de layout relevante, como [Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) ou [Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout) .
+O modificador FolEs `posicionar-conteúdo` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que permite **alinhar o conteúdo ao longo das direções de bloco e linha de uma só vez** (ou seja, as propriedades [`alinhar-conteúdo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-alinhar-conte%C3%BAdo) e [`justificar-conteúdo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-justificar-conte%C3%BAdo) em um sistema de layout relevante, como [Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) ou [Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout) .
 
 # Sintaxe
 
@@ -33,8 +33,8 @@ posicionar-conteúdo: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `alinhar-conteúdo`;
-* `justificar-conteúdo`;
+* [`alinhar-conteúdo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-alinhar-conte%C3%BAdo);
+* [`justificar-conteúdo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-justificar-conte%C3%BAdo).
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
