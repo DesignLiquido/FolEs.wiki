@@ -1,4 +1,4 @@
-O modificador FolEs `origem-perspectiva` determina a **posição** para a qual o visualizador está olhando. É usado como ponto de fuga pela propriedade `perspectiva`.
+O modificador FolEs `origem-perspectiva` determina a **posição** para a qual o visualizador está olhando. É usado como ponto de fuga pela propriedade [`perspectiva`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-perspectiva).
 
 # Sintaxe
 
