@@ -1,4 +1,4 @@
-O modificador FolEs `quebrar-dentro` define como as quebras de página, de coluna ou de região devem se comportar dentro de uma caixa. Se não houver nenhuma caixa gerada, a propriedade será ignorada.
+O modificador FolEs `quebrar-dentro` define como as **quebras** de página, de coluna ou de região **devem se comportar dentro de uma caixa**. Se não houver nenhuma caixa gerada, a propriedade será ignorada.
 
 # Sintaxe
 
