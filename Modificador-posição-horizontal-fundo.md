@@ -1,4 +1,4 @@
-O modificador FolEs `posição-horizontal-fundo` define a posição horizontal inicial para cada imagem do plano de fundo. A posição é relativa à camada de posição definida pela propriedade `origem-fundo`.
+O modificador FolEs `posição-horizontal-fundo` define a posição horizontal inicial para cada imagem do plano de fundo. A posição é relativa à camada de posição definida pela propriedade [`origem-fundo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-origem-fundo).
 
 
 # Sintaxe
