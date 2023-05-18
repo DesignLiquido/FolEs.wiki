@@ -1,4 +1,4 @@
-O modificador FolEs `ordem-pintura`  permite controlar a ordem na qual o preenchimento e os marcadores de pintura do conteúdo do texto e das formas são desenhados.
+O modificador FolEs `ordem-pintura`  permite controlar **a ordem** na qual o preenchimento e os marcadores de pintura do conteúdo do texto e das formas são desenhados.
 
 # Sintaxe
 
