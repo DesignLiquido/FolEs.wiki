@@ -1,4 +1,4 @@
-O modificador FolEs `opacidade` define a opacidade de um elemento. Opacidade é o oposto da transparência - é o que oculta o conteúdo por trás de um elemento.
+O modificador FolEs `opacidade` define a opacidade de um elemento. Opacidade é o oposto da transparência, logo, é o que **oculta o conteúdo** por trás de um elemento.
 
 # Sintaxe
 
