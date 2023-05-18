@@ -1,4 +1,4 @@
-O modificador FolEs `posição-texto-sublinhado` especifica a posição do texto sublinhado - que é definido ao atribuir o valor `sublinhado` à propriedade `decoração-texto`.
+O modificador FolEs `posição-texto-sublinhado` especifica a posição do texto sublinhado - que é definido ao atribuir o valor `sublinhado` à propriedade [`decoração-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-decora%C3%A7%C3%A3o-texto).
 
 
 # Sintaxe
