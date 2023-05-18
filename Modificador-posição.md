@@ -1,4 +1,4 @@
-O modificador FolEs `posição` define **como um elemento é posicionado** em um documento. As propriedades `superior`, `inferior`, `direita` e `esquerda` determinam a localização final dos elementos posicionados.
+O modificador FolEs `posição` define **como um elemento é posicionado** em um documento. As propriedades [`posição-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-superior), [`posição-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-inferior), [`posição-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-direita) e [`posição-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-esquerda) determinam a localização final dos elementos posicionados.
 
 
 # Sintaxe
