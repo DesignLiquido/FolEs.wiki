@@ -1,4 +1,4 @@
-O modificador FolEs `parar-encaixe-rolagem-mouse` define se o contêiner de rolagem da página pode ou não "passar por cima" de possíveis posições de encaixe.
+O modificador FolEs `parar-encaixe-rolagem-mouse` define se o contêiner de rolagem da página **pode ou não "passar por cima"** de possíveis posições de encaixe.
 
 # Sintaxe
 
