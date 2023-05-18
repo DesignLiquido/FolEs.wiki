@@ -1,4 +1,4 @@
-O modificador FolEs `posição-fundo` define a **posição inicial de cada imagem de plano de fundo**. A posição é relativa à camada de posição definida pela propriedade `origem-fundo`.
+O modificador FolEs `posição-fundo` define a **posição inicial de cada imagem de plano de fundo**. A posição é relativa à camada de posição definida pela propriedade [`origem-fundo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-origem-fundo).
 
 
 # Sintaxe
