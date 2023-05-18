@@ -25,10 +25,10 @@ recuo: desarmar;
 ```
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `recuo-superior`;
-* `recuo-direito`;
-* `recuo-inferior`;
-* `recuo-esquerdo`;
+* [`recuo-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recuo-superior);
+* [`recuo-direito`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recuo-direito);
+* [`recuo-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recuo-inferior);
+* [`recuo-esquerdo`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recuo-esquerdo).
 
 # Tradução para CSS
 
