@@ -21,8 +21,8 @@ recuo-em-bloco: desarmar;
 ```
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `recuo-em-bloco-fim`;
-* `início-recuo-em-bloco`;
+* [`recuo-em-bloco-fim`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recuo-em-bloco-fim);
+* [`início-recuo-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-in%C3%ADcio-recuo-em-bloco).
 
 # Tradução para CSS
 
