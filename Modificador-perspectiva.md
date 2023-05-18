@@ -1,6 +1,6 @@
-O modificador FolEs `perspectiva` é usada para dar a um elemento posicionado em 3D alguma perspectiva.
+O modificador FolEs `perspectiva` é usada para dar alguma perspectiva a um elemento posicionado em 3D.
 
-Este modificador define a que distância o objeto está do usuário. Portanto, um valor mais baixo resultará em um efeito 3D mais intenso do que um valor mais alto.
+Este modificador define **a que distância o objeto está do usuário**. Portanto, um valor mais baixo resultará em um efeito 3D mais intenso do que um valor mais alto.
 
 # Sintaxe
 
