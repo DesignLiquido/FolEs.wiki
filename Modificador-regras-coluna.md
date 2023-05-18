@@ -19,9 +19,9 @@ regras-coluna: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `regras-cor-coluna`;
-* `regras-estilo-coluna`;
-* `regras-largura-coluna`;
+* [`regras-cor-coluna`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-regras-cor-coluna);
+* [`regras-estilo-coluna`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-regras-estilo-coluna);
+* [`regras-largura-coluna`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-regras-largura-coluna);
 
 # Tradução para CSS
 
