@@ -1,4 +1,4 @@
-O modificador FolEs `recortar` define **a parte visível** de um elemento. A propriedade se aplica apenas a elementos absolutamente posicionados — ou seja, elementos cuja propriedade `posição` possua o valor `absoluta` ou `fixa`.
+O modificador FolEs `recortar` define **a parte visível** de um elemento. A propriedade se aplica apenas a elementos absolutamente posicionados — ou seja, elementos cuja propriedade [`posição`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o) possua o valor `absoluta` ou `fixa`.
 
 # Sintaxe
 
