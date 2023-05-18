@@ -20,10 +20,10 @@ recuo-rolagem-mouse: desarmar;
 ```
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `recuo-superior-rolagem-mouse`;
-* `recuo-direito-rolagem-mouse`;
-* `recuo-inferior-rolagem-mouse`;
-* `recuo-esquerdo-rolagem-mouse`;
+* [`recuo-superior-rolagem-mouse`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recuo-superior-rolagem-mouse);
+* [`recuo-direito-rolagem-mouse`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recuo-direito-rolagem-mouse);
+* [`recuo-inferior-rolagem-mouse`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recuo-inferior-rolagem-mouse);
+* [`recuo-esquerdo-rolagem-mouse`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recuo-esquerdo-rolagem-mouse).
 
 # Tradução para CSS
 
