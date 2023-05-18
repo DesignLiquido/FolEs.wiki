@@ -1,4 +1,4 @@
-O modificador FolEs `posição-legenda` define o posicionamento das legendas a partir da posição de uma referida tabela. Os valores são relativos ao `modo-escrita` da tabela especificada. 
+O modificador FolEs `posição-legenda` define o posicionamento das legendas a partir da posição de uma referida tabela. Os valores são relativos ao [`modo-escrita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modo-escrita) da tabela especificada. 
 
 
 # Sintaxe
