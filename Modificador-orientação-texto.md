@@ -1,4 +1,4 @@
-O modificador FolEs `orientação-texto` define **a orientação dos caracteres de texto em uma linha**. Afeta apenas o texto no modo vertical (quando a propriedade `modo-escrita` não possui o valor `horizontal`). É útil para controlar a exibição de idiomas que usam script vertical e também para criar cabeçalhos de tabela verticais.
+O modificador FolEs `orientação-texto` define **a orientação dos caracteres de texto em uma linha**. Afeta apenas o texto no modo vertical (quando a propriedade [`modo-escrita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modo-escrita) **não** possui o valor `horizontal`). É útil para controlar a exibição de idiomas que usam script vertical e também para criar cabeçalhos de tabela verticais.
 
 # Sintaxe
 
