@@ -1,4 +1,4 @@
-O modificador FolEs `posição-máscara` define a posição inicial para cada imagem de máscara definida, relativa à camada de posição da máscara definida pela propriedade `origem-máscara`.
+O modificador FolEs `posição-máscara` define a posição inicial para cada imagem de máscara definida, relativa à camada de posição da máscara definida pela propriedade [`origem-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-origem-m%C3%A1scara).
 
 
 # Sintaxe
