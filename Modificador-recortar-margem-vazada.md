@@ -1,4 +1,4 @@
-O modificador FolEs `recortar-margem-vazada` determina o quão fora de seus limites um elemento pode ser pintado antes de ser recortado. Para que esse modificador tenha efeito sobre um elemento, é necessário que a propriedade `vazamento` possua o valor `recortar`. O limite definido por essa propriedade é chamado de _borda de corte de estouro_ da caixa.
+O modificador FolEs `recortar-margem-vazada` determina o quão fora de seus limites um elemento pode ser pintado antes de ser recortado. Para que esse modificador tenha efeito sobre um elemento, é necessário que a propriedade [`vazamento`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-vazamento) possua o valor `recortar`. O limite definido por essa propriedade é chamado de _borda de corte de estouro_ da caixa.
 
 
 # Sintaxe
