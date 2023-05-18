@@ -1,4 +1,4 @@
-O modificador FolEs `propriedade-transição` define em quais propriedades CSS deve ser aplicado um [efeito de transição](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions).
+O modificador FolEs `propriedade-transição` define **em quais propriedades** deve ser aplicado um [efeito de transição](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions).
 
 
 # Sintaxe
