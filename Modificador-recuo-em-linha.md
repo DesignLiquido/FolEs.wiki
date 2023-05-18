@@ -21,8 +21,8 @@ recuo-em-linha: desarmar;
 ```
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `início-recuo-em-linha`;
-* `recuo-em-linha-fim`;
+* [`início-recuo-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-in%C3%ADcio-recuo-em-linha);
+* [`recuo-em-linha-fim`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recuo-em-linha-fim).
 
 # Tradução para CSS
 
