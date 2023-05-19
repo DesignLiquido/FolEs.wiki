@@ -1,6 +1,6 @@
-O modificador FolEs `tipo-máscara` define se um elemento SVG é usado como uma **luminância** ou uma **máscara alfa**. Aplica-se ao próprio elemento `máscara`.
+O modificador FolEs `tipo-máscara` define se um elemento SVG é usado como uma **luminância** ou uma **máscara alfa**. Aplica-se ao próprio elemento [`máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-m%C3%A1scara).
 
-Esta propriedade pode ser substituída por `modo-máscara`, que tem o mesmo efeito, mas se aplica ao elemento onde a máscara é usada. As máscaras **alfa** geralmente são mais rápidas de renderizar.
+Esta propriedade pode ser substituída por [`modo-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modo-m%C3%A1scara), que tem o mesmo efeito, mas se aplica ao elemento onde a máscara é usada. As máscaras **alfa** geralmente são mais rápidas de renderizar.
 
 # Sintaxe
 
