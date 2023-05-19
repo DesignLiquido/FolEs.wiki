@@ -1,4 +1,4 @@
-O modificador FolEs `substituir-idioma-fonte`  controla o uso de glifos específicos de um idioma no texto da aplicação.
+O modificador FolEs `substituir-idioma-fonte`  controla **o uso de glifos específicos de um idioma** no texto da aplicação.
 
 # Sintaxe
 
