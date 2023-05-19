@@ -1,4 +1,4 @@
-O modificador FolEs `tempo-transição` define como os valores intermediários são calculados para as propriedades CSS afetadas por um [efeito de transição](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions).
+O modificador FolEs `tempo-transição` define como os valores intermediários são calculados para as propriedades afetadas por um [efeito de transição](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions).
 
 
 # Sintaxe
