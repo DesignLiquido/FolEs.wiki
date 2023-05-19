@@ -1,4 +1,4 @@
-O modificador FolEs `transformar-caixa` define **a caixa de layout** à qual se relacionam às propriedades: `coordenadas`, `escala`, `girar`, `transformar`, `transformar-origem` e às demais propriedades individuais de transformação.
+O modificador FolEs `transformar-caixa` define **a caixa de layout** à qual se relacionam às propriedades: [`coordenadas`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-coordenadas), [`escala`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-escala), [`girar`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-girar), `transformar`, [`transformar-origem`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-transformar-origem) e às demais propriedades individuais de transformação.
 
 # Sintaxe
 
