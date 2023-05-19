@@ -20,8 +20,8 @@ vazamento: desarmar;
 ```
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `vazamento-horizontal`;
-* `vazamento-vertical`;
+* [`vazamento-horizontal`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-vazamento-horizontal);
+* [`vazamento-vertical`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-vazamento-vertical).
 
 # Tradução para CSS
 
