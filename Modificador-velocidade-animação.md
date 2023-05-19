@@ -1,4 +1,4 @@
-O modificador FolEs `velocidade-animação` define como uma animação progride na duração de cada ciclo.
+O modificador FolEs `velocidade-animação` define **como uma animação progride** na duração de cada ciclo.
 
 # Sintaxe
 
