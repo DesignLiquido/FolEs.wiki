@@ -1,4 +1,4 @@
-O modificador FolEs `vazamento-horizontal` define **o que é exibido** quando o conteúdo **ultrapassa** as bordas superior e inferior de um elemento de nível de bloco. Isso pode ser **nada**, uma **barra de rolagem** ou **o conteúdo excedente**. Essa propriedade também pode ser definida usando a propriedade abreviada `vazamento`.
+O modificador FolEs `vazamento-horizontal` define **o que é exibido** quando o conteúdo **ultrapassa** as bordas superior e inferior de um elemento de nível de bloco. Isso pode ser **nada**, uma **barra de rolagem** ou **o conteúdo excedente**. Essa propriedade também pode ser definida usando a propriedade abreviada [`vazamento`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-vazamento).
 
 # Sintaxe
 
