@@ -25,10 +25,10 @@ transição: desarmar;
 ```
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `propriedade-transição`;
-* `duração-transição`;
-* `tempo-transição`;
-* `atraso-transição`;
+* [`propriedade-transição`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-propriedade-transi%C3%A7%C3%A3o);
+* [`duração-transição`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-dura%C3%A7%C3%A3o-transi%C3%A7%C3%A3o);
+* [`tempo-transição`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tempo-transi%C3%A7%C3%A3o);
+* [`atraso-transição`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-atraso-transi%C3%A7%C3%A3o).
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
