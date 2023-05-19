@@ -18,12 +18,12 @@ variação-fonte: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `variação-fonte-alternativa`;
-* `variação-fonte-asiática`;
-* `variação-fonte-ligação`;
-* `variação-fonte-maiúscula`;
-* `variação-fonte-numérica`;
-* `variação-fonte-posição`;
+* [`variação-fonte-alternativa`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-varia%C3%A7%C3%A3o-fonte-alternativa);
+* [`variação-fonte-asiática`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-varia%C3%A7%C3%A3o-fonte-asi%C3%A1tica);
+* [`variação-fonte-ligação`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-varia%C3%A7%C3%A3o-fonte-liga%C3%A7%C3%A3o);
+* [`variação-fonte-maiúscula`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-varia%C3%A7%C3%A3o-fonte-mai%C3%BAscula);
+* [`variação-fonte-numérica`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-varia%C3%A7%C3%A3o-fonte-num%C3%A9rica);
+* [`variação-fonte-posição`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-varia%C3%A7%C3%A3o-fonte-posi%C3%A7%C3%A3o).
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
