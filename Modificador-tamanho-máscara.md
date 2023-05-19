@@ -1,4 +1,4 @@
-O modificador FolEs `tamanho-máscara` especifica **os tamanhos das imagens de máscara**. O tamanho da imagem pode ser total ou parcialmente limitado para preservar sua proporção.
+O modificador FolEs `tamanho-máscara` especifica **os tamanhos das imagens de máscara**. O tamanho da imagem pode ser **total** ou **parcialmente limitado** para preservar sua proporção.
 
 # Sintaxe
 
