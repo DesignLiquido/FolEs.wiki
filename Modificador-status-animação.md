@@ -1,4 +1,4 @@
-O modificador FolEs `status-animação` define se uma animação está em **execução** ou **pausada**.
+O modificador FolEs `status-animação` define **se uma animação** está em **execução** ou **pausada**.
 
 # Sintaxe
 
