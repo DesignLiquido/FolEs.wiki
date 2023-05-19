@@ -1,4 +1,4 @@
-O modificador FolEs `sombra-texto` **adiciona sombras ao texto**. Ele aceita uma lista de sombras separadas por vírgulas a serem aplicadas ao texto, independente do valor atribuído à propriedade `decoração-texto`. Cada sombra é descrita por alguma combinação de deslocamentos X (horizontal) e Y (vertical) do elemento, raio de desfoque e cor.
+O modificador FolEs `sombra-texto` **adiciona sombras ao texto**. Ele aceita uma lista de sombras separadas por vírgulas a serem aplicadas ao texto, independente do valor atribuído à propriedade [`decoração-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-decora%C3%A7%C3%A3o-texto). Cada sombra é descrita por alguma combinação de deslocamentos X (horizontal) e Y (vertical) do elemento, raio de desfoque e cor.
 
 # Sintaxe
 
