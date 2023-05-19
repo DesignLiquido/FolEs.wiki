@@ -1,8 +1,8 @@
-O modificador FolEs `tamanho-máximo-em-linha` define **o tamanho máximo**, horizontal ou vertical, **do bloco de um elemento**, dependendo do seu modo de escrita. Corresponde à propriedade `altura-máxima` ou `largura-máxima`, dependendo do valor atribuído à `modo-escrita`.
+O modificador FolEs `tamanho-máximo-em-linha` define **o tamanho máximo**, horizontal ou vertical, **do bloco de um elemento**, dependendo do seu modo de escrita. Corresponde à propriedade [`altura-máxima`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-altura-m%C3%A1xima) ou [`largura-máxima`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-m%C3%A1xima), dependendo do valor atribuído à [`modo-escrita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modo-escrita).
 
-Se o modo de escrita for orientado **verticalmente**, o valor de `tamanho-máximo-em-linha` refere-se à **altura máxima** do elemento; caso contrário, refere-se à **largura máxima** do elemento. 
+Se o modo de escrita for orientado **verticalmente**, o valor de `tamanho-máximo-em-linha` refere-se à [`altura-máxima`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-altura-m%C3%A1xima) do elemento; caso contrário, refere-se à [`largura-máxima`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-m%C3%A1xima) do elemento. 
 
-Uma propriedade relacionada é `tamanho-máximo-em-bloco`, que define a outra dimensão do elemento.
+Uma propriedade relacionada é [`tamanho-máximo-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-m%C3%A1ximo-em-bloco), que define a outra dimensão do elemento.
 
 # Sintaxe
 
