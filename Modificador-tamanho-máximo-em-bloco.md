@@ -1,8 +1,8 @@
-O modificador FolEs `tamanho-máximo-em-bloco` especifica **o tamanho máximo de um elemento** na direção oposta à direção de escrita, conforme especificado pela propriedade `modo-escrita`. Ou seja, se a direção da escrita for horizontal, então o modificador é equivalente à propriedade `altura-máxima`; se a direção da escrita for vertical, é a mesma que `largura-máxima`.
+O modificador FolEs `tamanho-máximo-em-bloco` especifica **o tamanho máximo de um elemento** na direção oposta à direção de escrita, conforme especificado pela propriedade [`modo-escrita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modo-escrita). Ou seja, se a direção da escrita for **horizontal**, então o modificador é equivalente à propriedade [`altura-máxima`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-altura-m%C3%A1xima); se a direção da escrita for **vertical**, é a mesma que [`largura-máxima`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-m%C3%A1xima).
 
-O comprimento máximo da outra dimensão do elemento é especificado através da propriedade `tamanho-máximo-em-linha`.
+O comprimento máximo da outra dimensão do elemento é especificado através da propriedade [`tamanho-máximo-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-m%C3%A1ximo-em-linha).
 
-Isso é útil porque o `largura-máxima` é sempre utilizado para tamanhos horizontais e `altura-máxima`, para tamanhos verticais. Se você precisar definir comprimentos com base no tamanho do conteúdo do texto, deverá ser capaz de fazê-lo com a direção da escrita em mente.
+Isso é útil porque o [`largura-máxima`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-m%C3%A1xima) é sempre utilizado para tamanhos horizontais e [`altura-máxima`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-altura-m%C3%A1xima), para tamanhos verticais. Se você precisar definir comprimentos com base no tamanho do conteúdo do texto, deverá ser capaz de fazê-lo com a direção da escrita em mente.
 
 # Sintaxe
 
