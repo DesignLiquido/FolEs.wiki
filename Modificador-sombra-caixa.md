@@ -1,4 +1,6 @@
-O modificador FolEs `sombra-caixa` **adiciona efeitos de sombra ao redor da moldura de um elemento**. Você pode definir vários efeitos separados por vírgulas. Uma sombra de caixa é descrita pelos deslocamentos X (horizontal) e Y (vertical) em relação ao elemento, raio de desfoque e dispersão e cor.
+O modificador FolEs `sombra-caixa` **adiciona efeitos de sombra ao redor da moldura de um elemento**. Você pode definir vários efeitos separados por vírgulas. 
+
+Uma sombra de caixa é descrita pelos deslocamentos X (horizontal) e Y (vertical) em relação ao elemento, raio de desfoque e dispersão e cor.
 
 # Sintaxe
 
