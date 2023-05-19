@@ -1,6 +1,6 @@
-O modificador FolEs `tamanho-em-bloco` define **o tamanho horizontal ou vertical do bloco de um elemento**, dependendo do seu modo de escrita. Corresponde tanto à propriedade `largura` quanto `altura`, dependendo do valor definido na propriedade `modo-escrita`.
+O modificador FolEs `tamanho-em-bloco` define **o tamanho horizontal ou vertical do bloco de um elemento**, dependendo do seu modo de escrita. Corresponde tanto à propriedade [`largura`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura) quanto [`altura`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-altura), dependendo do valor definido na propriedade [`modo-escrita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modo-escrita).
 
-Se o modo de escrita for orientado verticalmente, o valor de `tamanho-em-bloco` refere-se à largura do elemento; caso contrário, refere-se à altura do elemento. Uma propriedade relacionada é a `tamanho-em-linha`, que define a outra dimensão do elemento.
+Se o modo de escrita for orientado verticalmente, o valor de `tamanho-em-bloco` refere-se à largura do elemento; caso contrário, refere-se à altura do elemento. Uma propriedade relacionada é a [`tamanho-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-em-linha), que define a outra dimensão do elemento.
 
 
 # Sintaxe
