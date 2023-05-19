@@ -28,10 +28,10 @@ tamanho-grade: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* `início-linha-em-grade`;
-* `início-coluna-em-grade`;
-* `fim-linha-em-grade`;
-* `fim-coluna-em-grade`;
+* [`início-linha-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-in%C3%ADcio-linha-em-grade);
+* [`início-coluna-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-in%C3%ADcio-coluna-em-grade);
+* [`fim-linha-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-fim-linha-em-grade);
+* [`fim-coluna-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-fim-coluna-em-grade).
 
 # Tradução para CSS
 
