@@ -2,6 +2,10 @@ O modificador FolEs `sombra-caixa` **adiciona efeitos de sombra ao redor da mold
 
 Uma sombra de caixa é descrita pelos deslocamentos X (horizontal) e Y (vertical) em relação ao elemento, raio de desfoque e dispersão e cor.
 
+Este modificador permite que você projete uma sombra projetada do quadro de quase qualquer elemento. Se a propriedade [`raio-borda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-raio-borda) for especificada em um elemento com uma sombra de caixa, a sombra assume os mesmos cantos arredondados. A ordem de exibição de várias sombras de caixa segue a mesma lógica da propriedade [`sombra-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-sombra-texto), sendo que a primeira sombra especificada está no topo.
+
+A documentação do CSS possui um [gerador de sombra de caixa](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Backgrounds_and_Borders/Box-shadow_generator), uma ferramenta interativa que permite gerar e visualizar uma `sombra-caixa`.
+
 # Sintaxe
 
 ```foles
