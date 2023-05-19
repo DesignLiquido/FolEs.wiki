@@ -1,6 +1,6 @@
-O modificador FolEs `tamanho-mínimo-em-linha` define **o tamanho mínimo**, horizontal ou vertical, **do bloco de um elemento**, dependendo do seu modo de escrita. Ou seja, corresponde à propriedade `altura-mínima` ou `largura-mínima`, dependendo do valor atribuído à `modo-escrita`.
+O modificador FolEs `tamanho-mínimo-em-linha` define **o tamanho mínimo**, horizontal ou vertical, **do bloco de um elemento**, dependendo do seu modo de escrita. Ou seja, corresponde à propriedade [`altura-mínima`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-altura-m%C3%ADnima) ou [`largura-mínima`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-m%C3%ADnima), dependendo do valor atribuído à [`modo-escrita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modo-escrita).
 
-Uma propriedade relacionada é `tamanho-mínimo-em-bloco`, que define a outra dimensão do elemento.
+Uma propriedade relacionada é [`tamanho-mínimo-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-m%C3%ADnimo-em-bloco), que define a outra dimensão do elemento.
 
 # Sintaxe
 
