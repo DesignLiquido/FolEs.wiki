@@ -8,7 +8,7 @@ seleção-usuário: auto;
 seleção-usuário: nenhum;
 seleção-usuário: texto;
 seleção-usuário: tudo;
-seleção-usuário: contém;
+seleção-usuário: conter;
 seleção-usuário: elemento;
 
 /* Valores globais */
