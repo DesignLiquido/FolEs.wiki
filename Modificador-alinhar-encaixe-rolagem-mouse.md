@@ -1,4 +1,4 @@
-O modificador FolEs `alinhar-encaixe-rolagem-mouse` especifica **a posição de permanência de um bloco no contêiner pai**. Normalmente, o contêiner pai tem vários elementos dentro de si - e os demais elementos não são visíveis. Ao rolar a barra para qualquer posição para ver os demais elementos, o bloco marcado **se encaixa na posição definida pelo valor deste modificador**.
+O modificador FolEs `alinhar-encaixe-rolagem-mouse` especifica **a posição de permanência de um bloco no contêiner-pai**. Normalmente, o contêiner-pai tem vários elementos dentro de si que não são visíveis. Ao rolar a barra para qualquer posição, a fim de visualizar os demais elementos, o bloco marcado **encaixa-se na posição definida pelo valor deste modificador**.
 
 Os dois valores especificam o alinhamento de encaixe no eixo do bloco e no eixo embutido, respectivamente. Se apenas um valor for especificado, o segundo valor será padronizado para o mesmo valor.
 
