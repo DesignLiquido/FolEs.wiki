@@ -1,4 +1,4 @@
-O modificador FolEs `alinhar-conteúdo` define a distribuição **entre e ao redor dos itens** do conteúdo do **eixo transversal** de uma [flexbox](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Flexible_Box_Layout) ou do **eixo de bloco** de uma [grade](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Grid_Layout).
+O modificador FolEs `alinhar-conteúdo` define a distribuição **entre e ao redor dos itens** do conteúdo do **eixo transversal** de uma [flexbox](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Flexible_Box_Layout), ou do **eixo de bloco** de uma [grade](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Grid_Layout).
 
 # Sintaxe
 
@@ -38,9 +38,9 @@ alinhar-conteúdo: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `alinhar-conteúdo`
-- `alinhar-conteudo`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `alinhar-conteúdo`;
+- `alinhar-conteudo`.
 
 # Tradução para CSS
 
