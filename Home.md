@@ -1,4 +1,4 @@
-FolEs é uma linguagem de estilização de [documentos LMHT](https://github.com/DesignLiquido/LMHT) 100% em português, combinando qualidades das linguagens em que se inspira, CSS e SASS.
+FolEs é uma linguagem de estilização de [documentos LMHT](https://github.com/DesignLiquido/LMHT) 100% em português, combinando qualidades das linguagens em que se inspira – CSS e SASS.
 
 Um exemplo de código é apresentado abaixo:
 
@@ -8,7 +8,7 @@ lmht {
 }
 ```
 
-O estilo se aplica num documento LMHT como este:
+O estilo aplica-se num documento LMHT como este:
 
 ```lmht
 <lmht>
@@ -47,4 +47,4 @@ E nosso documento LMHT para:
 </lmht>
 ```
 
-O primeiro parágrafo terá 16 pixels de tamanho, e o segundo parágrafo terá 12 pixels de tamanho, por ter um seletor mais preciso (neste caso, um seletor por classe). 
+O primeiro parágrafo terá 16 pixels de tamanho, e o segundo, 12 pixels de tamanho, por ter um seletor mais preciso (neste caso, um seletor por classe). 
