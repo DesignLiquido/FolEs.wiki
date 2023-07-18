@@ -26,7 +26,7 @@ deslocamento: desarmar;
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`deslocamento-em-âncora`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-deslocamento-em-%C3%A2ncora);
 * [`distância-deslocamento`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-dist%C3%A2ncia-deslocamento);
-* `trajeto-deslocamento`;
+* [`trajeto-deslocamento`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-trajeto%E2%80%90deslocamento);
 * [`posição-deslocamento`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-posi%C3%A7%C3%A3o-deslocamento);
 * [`rotação-deslocamento`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-rota%C3%A7%C3%A3o-deslocamento);
 
