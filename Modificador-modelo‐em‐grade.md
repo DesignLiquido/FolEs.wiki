@@ -26,9 +26,9 @@ modelo-em-grade: desarmar;
 
 # Atribuição Abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
-* [`modelo-geral-em-grade`]();
-* [`modelo-colunas-em-grade`]();
-* [`modelo-linhas-em-grade`]();
+* [`modelo-geral-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modelo%E2%80%90geral%E2%80%90em%E2%80%90grade);
+* [`modelo-colunas-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modelo%E2%80%90colunas%E2%80%90em%E2%80%90grade);
+* [`modelo-linhas-em-grade`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modelo%E2%80%90linhas%E2%80%90em%E2%80%90grade);
 
 
 # Tradução para CSS
