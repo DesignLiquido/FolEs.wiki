@@ -10,6 +10,10 @@ modelo-colunas-em-grade: nenhum;
 
 /* Valores da faixa de lista */
 modelo-colunas-em-grade: 100px 1fr;
+modelo-em-grade: sub-grade;
+modelo-em-grade: alvenaria;
+modelo-em-grade: conteudo-máximo;
+modelo-em-grade: conteudo-mínimo;
 
 /* Valores globais */
 modelo-colunas-em-grade: herdar;
