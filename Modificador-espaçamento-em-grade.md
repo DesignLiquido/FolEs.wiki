@@ -4,6 +4,9 @@ O modificador FolEs `espaçamento-em-grade` define o tamanho do intervalo entre 
 ```foles
 /* Valores específicos */
 espaçamento-em-grade: 20px;
+espaçamento-em-grade: 1em;
+espaçamento-em-grade: 3vmin;
+espaçamento-em-grade: 0.5cm;
 
 /* Valores globais */
 espaçamento-em-grade: herdar;
