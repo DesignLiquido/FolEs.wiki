@@ -5,7 +5,7 @@ O modificador FolEs `imagem-borda` desenha uma imagem em torno de um determinado
 
 ```foles
 /* Valores URL */
-imagem-borda: url("/images/border.png")
+imagem-borda: url("/images/border.png");
 
 /* Valores globais */
 imagem-borda: herdar;
