@@ -1,6 +1,6 @@
 O modificador FolEs `alinhar-itens` define o valor da propriedade [`alinhar-se`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-alinhar-se) em todos os elementos filhos. 
 
-No [flexbox](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Flexible_Box_Layout), o modificador controla o alinhamento dos itens no [Eixo Cruzado](https://developer.mozilla.org/en-US/docs/Glossary/Cross_Axis). No Layout de [grade](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Grid_Layout), controla o alinhamento dos itens no Eixo do Bloco, dentro de sua própria área.
+No [flexbox](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Flexible_Box_Layout), o modificador controla o alinhamento dos itens no [Eixo Cruzado](https://developer.mozilla.org/en-US/docs/Glossary/Cross_Axis). No _layout_ de [grade](https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_Grid_Layout), controla o alinhamento dos itens no Eixo do Bloco, dentro de sua própria área.
 
 # Sintaxe
 
