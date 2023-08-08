@@ -1,4 +1,4 @@
-O modificador FolEs `alinhar-texto` define o **alinhamento horizontal** do conteúdo dentro de um elemento em [bloco](https://developer.mozilla.org/en-US/docs/Glossary/Block/CSS) ou da célula de uma [tabela](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Table). Isso significa que o modificador possui o mesmo comportamento da propriedade [`alinhar-vertical`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-alinhar-vertical), mas operando na direção horizontal.
+O modificador FolEs `alinhar-texto` define o **alinhamento horizontal** do conteúdo dentro de um elemento em [bloco](https://developer.mozilla.org/en-US/docs/Glossary/Block/CSS) ou da célula de uma [tabela](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Table). Isso significa que o modificador tem o mesmo comportamento da propriedade [`alinhar-vertical`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-alinhar-vertical), mas opera na direção horizontal.
 
 # Sintaxe
 
