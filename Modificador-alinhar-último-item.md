@@ -22,7 +22,7 @@ alinhar-último-item: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+Há duas nomenclaturas válidas para referenciar este modificador:
 - `alinhar-último-item`
 - `alinhar-ultimo-item`
 
