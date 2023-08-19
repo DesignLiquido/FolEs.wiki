@@ -18,4 +18,4 @@ espaçamento-em-grade: desarmar;
 
 # Tradução para CSS
 
-`espaçamento-em-grade` é traduzido para [`grid-gap`](https://developer.mozilla.org/pt-BR/docs/Web/CSS/grid-gap).
+`espaçamento-em-grade` é traduzido para [`grid-gap`](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-gap).
