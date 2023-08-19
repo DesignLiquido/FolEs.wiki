@@ -1,4 +1,4 @@
-O modificador FolEs `espaçamento-coluna` define o tamanho do [espaço](https://developer.mozilla.org/en-US/docs/Glossary/Gutters) entre as colunas de um elemento
+O modificador FolEs `espaçamento-coluna` define o tamanho do [espaço](https://developer.mozilla.org/en-US/docs/Glossary/Gutters) entre as colunas de um elemento.
 
 # Sintaxe
 
