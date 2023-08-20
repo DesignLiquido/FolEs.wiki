@@ -1,4 +1,4 @@
-O modificador FolEs `fatiar-imagem-borda` **divide em regiões** a imagem especificada pela propriedade `origem-imagem-borda`. [Essas regiões formam os componentes da imagem de borda](https://developer.mozilla.org/en-US/docs/Web/CSS/border-image) de um elemento
+O modificador FolEs `fatiar-imagem-borda` **divide em regiões** a imagem especificada pela propriedade `origem-imagem-borda`. [Essas regiões formam os componentes da imagem de borda](https://developer.mozilla.org/en-US/docs/Web/CSS/border-image) de um elemento.
 
 # Sintaxe
 
