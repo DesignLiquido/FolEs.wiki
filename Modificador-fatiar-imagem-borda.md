@@ -29,4 +29,4 @@ fatiar-imagem-borda: desarmar;
 
 # Tradução para CSS
 
-`fatiar-imagem-borda` é traduzido para [`border-image-slice`](https://developer.mozilla.org/en-US/docs/Web/CSS/mask-border-slice).
+`fatiar-imagem-borda` é traduzido para [`border-image-slice`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-image-slice).
