@@ -8,7 +8,7 @@ recuo-em-bloco-rolagem-mouse: auto;
 
 /* Valores de comprimento */
 recuo-em-bloco-rolagem-mouse: 10px;
-recuo-em-bloco-rolagem-mouse: 1em 0.5em;;
+recuo-em-bloco-rolagem-mouse: 1em 0.5em;
 recuo-em-bloco-rolagem-mouse: 10em;
 
 /* Valores globais */
