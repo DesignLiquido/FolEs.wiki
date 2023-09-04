@@ -24,7 +24,7 @@ altura-mínima: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+Há duas nomenclaturas válidas para referenciar este modificador:
 - `altura-mínima`
 - `altura-minima`
 
