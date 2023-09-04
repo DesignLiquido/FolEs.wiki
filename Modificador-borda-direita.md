@@ -22,7 +22,7 @@ borda-direita: desarmar;
 
 ```
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`largura-borda-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-borda-direita);
 * [`estilo-borda-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-direita);
