@@ -1,4 +1,4 @@
-O modificador FolEs `combinar-texto-vertical` define a combinação de caracteres no espaço de um único caractere. Se o texto combinado for maior que `1em`, o agente do usuário deve ajustar o conteúdo em `1em`. Esta propriedade só tem efeito no **modo de escrita vertical**.
+O modificador FolEs `combinar-texto-vertical` define a combinação de caracteres no espaço de um único caractere. Se o texto combinado for maior que `1em`, o agente do usuário deve ajustar o conteúdo em `1em`. Essa propriedade só tem efeito no **modo de escrita vertical**.
 
 # Sintaxe
 
