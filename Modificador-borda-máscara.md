@@ -25,11 +25,11 @@ borda-máscara: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+Há duas nomenclaturas válidas para referenciar este modificador:
 - `borda-máscara`
 - `borda-mascara`
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`modo-borda-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-modo-borda-m%C3%A1scara);
 * [`início-borda-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-in%C3%ADcio-borda-m%C3%A1scara);
