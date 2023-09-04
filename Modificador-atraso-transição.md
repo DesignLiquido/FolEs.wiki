@@ -1,4 +1,4 @@
-O modificador FolEs `atraso-transição` **especifica o tempo de espera** antes de iniciar o [efeito de transição](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions) de uma propriedade quando seu valor muda.
+O modificador FolEs `atraso-transição` **especifica o tempo de espera**, quando este valor é alterado, antes de iniciar o [efeito de transição](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions) de uma propriedade.
 
 # Sintaxe
 
@@ -17,7 +17,7 @@ atraso-transição: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+Há duas nomenclaturas válidas para referenciar este modificador:
 - `atraso-transição`
 - `atraso-transicao`
 
