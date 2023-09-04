@@ -1,4 +1,4 @@
-O modificador FolEs `colunas` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que define **o número de colunas** a serem usadas ao desenhar o conteúdo de um elemento, bem como as **larguras** dessas colunas.
+O modificador FolEs `colunas` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que define **o número de colunas** a serem utilizadas ao desenhar o conteúdo de um elemento, bem como as **larguras** dessas colunas.
 
 # Sintaxe
 
