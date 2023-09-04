@@ -1,4 +1,4 @@
-O modificador FolEs `área-máscara` determina a área que é afetada por uma máscara. O conteúdo pintado de um elemento deve ser restrito a esta área. 
+O modificador FolEs `área-máscara` determina a área afetada por uma máscara. O conteúdo pintado de um elemento deve ser restrito a esta área. 
 
 # Sintaxe
 
@@ -15,7 +15,7 @@ O modificador FolEs `área-máscara` determina a área que é afetada por uma m�
 /* Valores específicos */
 área-máscara: não-recortar;
 
-/* Valores específicos não-padronizados */
+/* Valores específicos não padronizados */
 área-máscara: borda;
 área-máscara: preenchimento;
 área-máscara: modo-conteúdo;
@@ -35,7 +35,7 @@ O modificador FolEs `área-máscara` determina a área que é afetada por uma m�
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+Há duas nomenclaturas válidas para referenciar este modificador:
 - `área-máscara`
 - `area-mascara`
 
