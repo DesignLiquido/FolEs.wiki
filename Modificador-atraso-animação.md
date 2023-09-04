@@ -21,7 +21,7 @@ atraso-animação: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+Há duas nomenclaturas válidas para referenciar este modificador:
 - `atraso-animação`
 - `atraso-animacao`
 
