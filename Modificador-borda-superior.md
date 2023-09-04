@@ -16,10 +16,10 @@ borda-superior: desarmar;
 
 ```
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`largura-borda-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-borda-superior);
-* [`estilo-borda-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-superior);
+* [`estilo-borda-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-superior);
 * [`cor-borda-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-superior);
 
 # Tradução para CSS
