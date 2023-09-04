@@ -1,4 +1,4 @@
-O modificador FolEs `ao-mudar` especifica aos navegadores **como um elemento deve mudar**. Os navegadores podem configurar otimizações antes que um elemento seja realmente alterado. Esses tipos de otimizações podem aumentar a capacidade de resposta de uma página.
+O modificador FolEs `ao-mudar` especifica aos navegadores **como um elemento deve mudar**. Os navegadores podem configurar otimizações antes que um elemento seja realmente alterado. Tais otimizações podem aumentar a capacidade de resposta de uma página.
 
 # Sintaxe
 
