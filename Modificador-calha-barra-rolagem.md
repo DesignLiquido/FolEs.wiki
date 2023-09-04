@@ -1,4 +1,4 @@
-O modificador FolEs `calha-barra-rolagem` permite reservar espaço para a barra de rolagem da página, evitando alterações de layout indesejadas à medida em que o conteúdo cresce. O modificador também evita recursos visuais desnecessários quando a rolagem não é necessária.
+O modificador FolEs `calha-barra-rolagem` permite reservar espaço para a barra de rolagem da página, evitando alterações de layout indesejadas à medida que o conteúdo cresce. O modificador também evita recursos visuais desnecessários quando a rolagem não é necessária.
 
 A calha da barra de rolagem **é o espaço entre a borda interna de um elemento e a borda externa de seu preenchimento**, onde o navegador pode exibir uma barra de rolagem. Se nenhuma barra de rolagem estiver presente, a calha será pintada como uma extensão do preenchimento.
 
