@@ -9,7 +9,7 @@ aparência: auto;
 aparência: botão-menu;
 aparência: campo-texto;
 
-/* Valores compatíveis - todos os valores abaixo possuem o mesmo comportamento do valor 'auto' */
+/* Valores compatíveis – todos os valores abaixo possuem o mesmo comportamento do valor 'auto' */
 aparência: botão;
 aparência: caixa-seleção;
 aparência: caixa-listagem;
@@ -33,7 +33,7 @@ aparência: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+Há duas nomenclaturas válidas para referenciar este modificador:
 - `aparência`
 - `aparencia`
 
