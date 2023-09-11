@@ -1,4 +1,4 @@
-O modificador FolEs `conteúdo` substitui um elemento por um valor gerado. Os objetos inseridos usando esta propriedade são [elementos substituídos](https://developer.mozilla.org/en-US/docs/Web/CSS/Replaced_element) anônimos.
+O modificador FolEs `conteúdo` substitui um elemento por um valor gerado. Os objetos inseridos usando essa propriedade são [elementos substituídos](https://developer.mozilla.org/en-US/docs/Web/CSS/Replaced_element) anônimos.
 
 
 # Sintaxe
@@ -27,7 +27,7 @@ conteúdo: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+Há duas nomenclaturas válidas para referenciar este modificador:
 - `conteúdo`
 - `conteudo`
 
