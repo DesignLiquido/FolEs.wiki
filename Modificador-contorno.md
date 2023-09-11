@@ -24,7 +24,7 @@ contorno: desarmar;
 
 ```
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`cor-contorno`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-contorno);
 * [`estilo-contorno`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-contorno);
