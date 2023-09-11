@@ -19,7 +19,7 @@ configurações-variação-fonte: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+Há duas nomenclaturas válidas para referenciar este modificador:
 - `configurações-variação-fonte`
 - `configuraçoes-variacao-fonte`
 
