@@ -1,4 +1,4 @@
-O modificador FolEs `composição-máscara` representa uma operação de composição usada na camada de máscara atual com as camadas de máscara abaixo dela.
+O modificador FolEs `composição-máscara` representa uma operação de composição da camada de máscara atual com as camadas de máscara abaixo dela.
 
 # Sintaxe
 
@@ -19,7 +19,7 @@ composição-máscara: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
+Há duas nomenclaturas válidas para referenciar este modificador:
 - `composição-máscara`
 - `composicao-mascara`
 
