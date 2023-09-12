@@ -7,23 +7,23 @@ O modificador FolEs `cor` define o valor da [cor](https://developer.mozilla.org/
 color: vermelho;
 color: laranja;
 
-/* Valores Hexadecimais */
+/* Valores hexadecimais */
 color: #090;
 color: #009900;
 color: #090a;
 color: #009900aa;
 
 /* Valores RGB */
-cor: rgb(34, 12, 64, 0.6);
-cor: rgba(34, 12, 64, 0.6);
-cor: rgb(34 12 64 / 0.6);
-cor: rgba(34 12 64 / 0.3);
+cor: rgb(34, 12, 64);
+cor: rgba(34, 12, 64);
+cor: rgb(34 12 64);
+cor: rgba(34 12 64);
 
 /* Valores HSL */
-cor: hsl(30, 100%, 50%, 0.6);
-cor: hsla(30, 100%, 50%, 0.6);
-cor: hsl(30 100% 50% / 0.6);
-cor: hsla(30 100% 50% / 0.6);
+cor: hsl(30, 100%, 50%);
+cor: hsla(30, 100%, 50%);
+cor: hsl(30 100% 50%);
+cor: hsla(30 100% 50%);
 
 /* Valores globais */
 cor: herdar;
