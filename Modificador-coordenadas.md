@@ -1,4 +1,4 @@
-O modificador FolEs `coordenadas` permite **especificar transformações de tradução individualmente**, independente da propriedade. Isso mapeia melhor o uso típico da interface do usuário e evita a necessidade de lembrar a ordem exata das funções de transformação a serem especificadas na propriedade `transformar`.
+O modificador FolEs `coordenadas` permite **especificar transformações de tradução de modo individual**, independentemente da propriedade. Isso mapeia melhor o uso típico da interface do usuário e evita a necessidade de lembrar a ordem exata das funções de transformação a serem especificadas na propriedade `transformar`.
 
 # Sintaxe
 
