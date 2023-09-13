@@ -20,8 +20,8 @@ configurações-variação-fonte: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador:
-- `configurações-variação-fonte`
-- `configuraçoes-variacao-fonte`
+- `configurações-variação-fonte`;
+- `configuraçoes-variacao-fonte`.
 
 # Tradução para CSS
 
