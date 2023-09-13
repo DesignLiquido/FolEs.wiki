@@ -20,7 +20,7 @@ borda-em-bloco: desarmar;
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`largura-borda-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-borda-em-bloco);
 * [`estilo-borda-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-em-bloco);
-* [`cor-borda-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-em-bloco);
+* [`cor-borda-em-bloco`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-em-bloco).
 
 # Tradução para CSS
 
