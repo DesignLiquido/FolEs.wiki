@@ -26,7 +26,7 @@ borda-direita: desarmar;
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`largura-borda-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-borda-direita);
 * [`estilo-borda-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-direita);
-* [`cor-borda-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-direita); 
+* [`cor-borda-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-direita). 
 
 
 # Tradução para CSS
