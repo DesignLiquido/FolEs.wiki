@@ -23,8 +23,8 @@ alinhar-último-item: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador:
-- `alinhar-último-item`
-- `alinhar-ultimo-item`
+- `alinhar-último-item`;
+- `alinhar-ultimo-item`.
 
 # Tradução para CSS
 
