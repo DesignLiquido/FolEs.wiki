@@ -1,4 +1,4 @@
-O modificador FolEs `cor-borda-em-bloco` define a **cor das bordas em linha de um elemento**, que mapeia para uma cor de borda física, dependendo do modo de escrita, direcionalidade e orientação do texto do elemento.
+O modificador FolEs `cor-borda-em-bloco` define a **cor das bordas em linha de um elemento**, que mapeia para uma cor de borda física conforme o modo de escrita, direcionamento e orientação do texto do elemento.
 
 # Sintaxe
 
