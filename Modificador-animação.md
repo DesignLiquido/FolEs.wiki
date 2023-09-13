@@ -15,7 +15,7 @@ animação: desarmar;
 
 ```
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`atraso-animação`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-atraso-anima%C3%A7%C3%A3o);
 * [`direção-animação`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-dire%C3%A7%C3%A3o-anima%C3%A7%C3%A3o);
@@ -24,7 +24,7 @@ Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`repetir-animação`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-repetir-anima%C3%A7%C3%A3o);
 * `nome-animação`;
 * [`status-animação`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-status-anima%C3%A7%C3%A3o);
-* [`velocidade-animação`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-velocidade-anima%C3%A7%C3%A3o);
+* [`velocidade-animação`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-velocidade-anima%C3%A7%C3%A3o).
 
 # Tradução para CSS
 
