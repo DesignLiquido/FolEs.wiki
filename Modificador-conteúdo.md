@@ -28,8 +28,8 @@ conteúdo: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador:
-- `conteúdo`
-- `conteudo`
+- `conteúdo`;
+- `conteudo`.
 
 # Tradução para CSS
 
