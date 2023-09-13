@@ -10,7 +10,7 @@ cor-borda: vermelho;
 cor-borda: vermelho #f015ca;
 
 /* superior | esquerda e direita | inferior */
-cor-borda: vermelho rgb(240, 30, 50, 0.7) verde;
+cor-borda: vermelho rgb(240, 30, 50) verde;
 
 /* superior | direita | inferior | esquerda */
 cor-borda: vermelho amarelo verde azul;
@@ -24,12 +24,12 @@ cor-borda: desarmar;
 
 ```
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`cor-borda-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-superior);
 * [`cor-borda-direita`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-direita);
 * [`cor-borda-inferior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-inferior);
-* [`cor-borda-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-esquerda);
+* [`cor-borda-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-esquerda).
 
 # Tradução para CSS
 
