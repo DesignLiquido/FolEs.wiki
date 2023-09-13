@@ -7,7 +7,7 @@ O modificador FolEs `cor-borda-direita` define a cor da [borda](https://develope
 cor-borda-direita: vermelho;
 cor-borda-direita: #ffbb00;
 cor-borda-direita: rgb(255 0 0);
-cor-borda-direita: hsl(100deg 50% 25% / 0.75);
+cor-borda-direita: hsl(100deg 50% 25%);
 cor-borda-direita: transparente;
 
 /* Valores globais */
