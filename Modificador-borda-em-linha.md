@@ -20,7 +20,7 @@ borda-em-linha: desarmar;
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`largura-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-borda-em-linha);
 * [`estilo-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-em-linha);
-* [`cor-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-em-linha);
+* [`cor-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-em-linha).
 
 # Tradução para CSS
 
