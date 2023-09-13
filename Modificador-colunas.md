@@ -24,10 +24,10 @@ colunas: desarmar;
 
 ```
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`contar-coluna`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-contar-coluna);
-* [`largura-coluna`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-coluna);
+* [`largura-coluna`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-coluna).
 
 
 # Tradução para CSS
