@@ -7,7 +7,7 @@ O modificador FolEs `cor-fundo` define a cor de fundo de um elemento.
 cor-fundo: vermelho;
 cor-fundo: indigo;
 
-/* Valor Hexadecimal */
+/* Valor hexadecimal */
 cor-fundo: #bbff00; /* opaco */
 cor-fundo: #11ffee00; /* transparente */
 cor-fundo: #11ffeeff; /* totalmente opaco */
