@@ -1,4 +1,4 @@
-O modificador FolEs `cor-início-borda-em-bloco` define **a cor da borda do início do bloco de um elemento**, que mapeia para uma cor de borda física, dependendo do modo de escrita do elemento, direcionalidade e orientação do texto. 
+O modificador FolEs `cor-início-borda-em-bloco` define **a cor da borda do início do bloco de um elemento**, que mapeia para uma cor de borda física conforme o modo de escrita do elemento, direcionamento e a orientação do texto. 
 
 # Sintaxe
 
@@ -16,9 +16,9 @@ cor-início-borda-em-bloco: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `cor-início-borda-em-bloco`
-- `cor-inicio-borda-em-bloco`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `cor-início-borda-em-bloco`;
+- `cor-inicio-borda-em-bloco`.
 
 # Tradução para CSS
 
