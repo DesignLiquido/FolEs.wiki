@@ -7,7 +7,7 @@ O modificador FolEs `cor-borda-esquerda` define a cor da borda esquerda de um el
 cor-borda-esquerda: amarelo;
 cor-borda-esquerda: #ffbb00;
 cor-borda-esquerda: rgb(255, 0, 0);
-cor-borda-esquerda: hsl(100deg 50% 25%);
+cor-borda-esquerda: hsl(100deg 50% 25% / 0.75%);
 cor-borda-esquerda: transparente;
 
 /* Valores globais */
