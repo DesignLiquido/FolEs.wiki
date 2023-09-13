@@ -7,7 +7,7 @@ O modificador FolEs `cor-borda-inferior` define a cor da borda inferior de um el
 cor-borda-inferior: vermelho;
 cor-borda-inferior: #ffbb00;
 cor-borda-inferior: rgb(255, 0, 0);
-cor-borda-inferior: hsl(100deg 50% 25%);
+cor-borda-inferior: hsl(100deg 50% 25% / 0.75%);
 cor-borda-inferior: transparente;
 
 /* Valores globais */
