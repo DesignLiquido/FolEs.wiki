@@ -26,8 +26,8 @@ borda-máscara: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador:
-- `borda-máscara`
-- `borda-mascara`
+- `borda-máscara`;
+- `borda-mascara`.
 
 # Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
