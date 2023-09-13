@@ -25,8 +25,8 @@ altura-máxima: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador:
-- `altura-máxima`
-- `altura-maxima`
+- `altura-máxima`;
+- `altura-maxima`.
 
 # Tradução para CSS
 
