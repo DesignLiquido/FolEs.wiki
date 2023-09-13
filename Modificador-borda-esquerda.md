@@ -26,7 +26,7 @@ borda-esquerda: desarmar;
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`largura-borda-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-largura-borda-esquerda);
 * [`estilo-borda-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-esquerda);
-* [`cor-borda-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-esquerda);
+* [`cor-borda-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-esquerda).
 
 
 # Tradução para CSS
