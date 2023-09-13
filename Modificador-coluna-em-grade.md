@@ -16,10 +16,10 @@ coluna-em-grade: desarmar;
 
 ```
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `fim-coluna-em-grade`;
-* `início-coluna-em-grade`;
+* `início-coluna-em-grade`.
 
 # Tradução para CSS
 
