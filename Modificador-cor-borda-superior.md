@@ -7,7 +7,7 @@ O modificador FolEs `cor-borda-superior` define a cor da borda superior de um el
 cor-borda-superior: amarelo;
 cor-borda-superior: #ffbb00;
 cor-borda-superior: rgb(255, 0, 0);
-cor-borda-superior: hsl(100deg 50% 25% / 0.75);
+cor-borda-superior: hsl(100deg 50% 25%);
 cor-borda-superior: transparente;
 
 /* Valores globais */
