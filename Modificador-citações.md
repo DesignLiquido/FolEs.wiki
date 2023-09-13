@@ -23,8 +23,8 @@ citações: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador:
-- `citações`
-- `citacoes`
+- `citações`;
+- `citacoes`.
 
 # Tradução para CSS
 
