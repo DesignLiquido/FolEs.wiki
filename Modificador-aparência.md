@@ -34,8 +34,8 @@ aparência: desarmar;
 
 # Propriedade FolEs
 Há duas nomenclaturas válidas para referenciar este modificador:
-- `aparência`
-- `aparencia`
+- `aparência`;
+- `aparencia`.
 
 # Tradução para CSS
 
