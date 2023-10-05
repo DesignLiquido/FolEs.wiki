@@ -1,4 +1,4 @@
-O modificador FolEs `decoração-linha-texto` define o tipo de decoração que é usado no texto de um elemento.
+O modificador FolEs `decoração-linha-texto` define o tipo de decoração usada no texto de um elemento.
 
 # Sintaxe
 
@@ -12,7 +12,7 @@ decoração-linha-texto: piscar;
 
 /* Múltiplos valores */
 decoração-linha-texto: sublinhado linha-superior;
-decoração-linha-texto: linha-superior sublinhado atraves-linha;
+decoração-linha-texto: linha-superior sublinhado através-linha;
 
 /* Valores globais */
 decoração-linha-texto: herdar;
@@ -23,9 +23,9 @@ decoração-linha-texto: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `decoração-linha-texto`
-- `decoracao-linha-texto`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `decoração-linha-texto`;
+- `decoracao-linha-texto`.
 
 # Tradução para CSS
 
