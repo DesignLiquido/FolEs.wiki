@@ -1,6 +1,6 @@
-O modificador FolEs `cursor` define o cursor do mouse para mostrar **quando o ponteiro do mouse estiver sobre um elemento**.
+O modificador FolEs `cursor` define o cursor do mouse a ser mostrado **quando o ponteiro estiver sobre um elemento**.
 
-A configuração do cursor deve informar aos usuários sobre as operações do mouse que podem ser executadas no local atual, incluindo: seleção de texto, ativação de ajuda ou menus de contexto, cópia de conteúdo, redimensionamento de tabelas e assim por diante. Você pode especificar o tipo de cursor usando uma palavra-chave ou carregar um ícone específico para usar.
+A configuração do cursor deve informar aos usuários sobre as operações do mouse que podem ser executadas no local atual, incluindo: seleção de texto, ativação de ajuda ou menus de contexto, cópia de conteúdo, redimensionamento de tabelas etc. Você pode especificar o tipo de cursor usando uma palavra-chave ou carregar um ícone específico para usar.
 
 # Sintaxe
 
