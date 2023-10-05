@@ -6,8 +6,8 @@ O modificador FolEs `cor-ênfase-texto` define a cor das marcas de ênfase do te
 /* cor */
 cor-ênfase-texto: azul;
 cor-ênfase-texto: #555;
-cor-ênfase-texto: rgb(0 200);
-cor-ênfase-texto: hsl(228deg 4% 24%);
+cor-ênfase-texto: rgb(0 200 0);
+cor-ênfase-texto: hsl(228deg 4% 24% 0.8);
 
 /* Valores globais */
 cor-ênfase-texto: herdar;
