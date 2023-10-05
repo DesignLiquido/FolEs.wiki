@@ -20,9 +20,9 @@ decoração-estilo-texto: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `decoração-estilo-texto`
-- `decoracao-estilo-texto`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `decoração-estilo-texto`;
+- `decoracao-estilo-texto`.
 
 # Tradução para CSS
 
