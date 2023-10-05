@@ -1,6 +1,6 @@
-O modificador FolEs `células-vazias` define **se as bordas e planos de fundo aparecem ao redor das células** da [tabela](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table) que não têm conteúdo visível.
+O modificador FolEs `células-vazias` define **se as bordas e planos de fundo da [tabela] aparecem ao redor das células**(https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table) que não têm conteúdo visível.
 
-Esta propriedade tem efeito somente quando a propriedade [`recolher-borda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recolher-borda) possui o valor `separar`.
+Esta propriedade tem efeito somente quando a propriedade [`recolher-borda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-recolher-borda) tem o valor `separar`.
 
 # Sintaxe
 
@@ -19,9 +19,9 @@ células-vazias: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `células-vazias`
-- `celulas-vazias`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `células-vazias`;
+- `celulas-vazias`.
 
 # Tradução para CSS
 
