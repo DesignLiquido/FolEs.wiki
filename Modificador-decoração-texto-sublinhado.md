@@ -17,9 +17,9 @@ decoração-texto-sublinhado: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `decoração-texto-sublinhado`
-- `decoracao-texto-sublinhado`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `decoração-texto-sublinhado`;
+- `decoracao-texto-sublinhado`.
 
 # Tradução para CSS
 
