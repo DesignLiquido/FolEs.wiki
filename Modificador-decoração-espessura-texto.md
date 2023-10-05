@@ -23,9 +23,9 @@ decoração-espessura-texto: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `decoração-espessura-texto`
-- `decoracao-espessura-texto`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `decoração-espessura-texto`;
+- `decoracao-espessura-texto`.
 
 # Tradução para CSS
 
