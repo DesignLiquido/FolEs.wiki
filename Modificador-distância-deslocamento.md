@@ -21,9 +21,9 @@ distância-deslocamento: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `distância-deslocamento`
-- `distancia-deslocamento`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `distância-deslocamento`;
+- `distancia-deslocamento`.
 
 # Tradução para CSS
 
