@@ -1,4 +1,4 @@
-O modificador FolEs `direção-animação` define se uma animação deve ser reproduzida para **frente**, para **trás** ou **alternar** entre reproduzir a sequência para frente e para trás.
+O modificador FolEs `direção-animação` define se uma animação deve ser reproduzida para a **frente**, para **trás** ou **alternar** entre reproduzir a sequência para a frente e para trás.
 
 # Sintaxe
 
@@ -18,9 +18,9 @@ direção-animação: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `direção-animação`
-- `direcao-animacao`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `direção-animação`;
+- `direcao-animacao`.
 
 # Tradução para CSS
 
