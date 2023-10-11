@@ -1,4 +1,4 @@
-O modificador FolEs `ênfase-texto` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que aplica marcas de ênfase em elementos de texto - exceto espaços e caracteres de controle.
+O modificador FolEs `ênfase-texto` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que aplica marcas de ênfase em elementos de texto – exceto espaços e caracteres de controle.
 
 # Sintaxe
 
@@ -25,15 +25,15 @@ O modificador FolEs `ênfase-texto` é uma propriedade de [atribuição abreviad
 
 ```
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`estilo-ênfase-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-%C3%AAnfase-texto);
-* [`cor-ênfase-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-%C3%AAnfase-texto);
+* [`cor-ênfase-texto`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-%C3%AAnfase-texto).
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `ênfase-texto`
-- `enfase-texto`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `ênfase-texto`;
+- `enfase-texto`.
 
 # Tradução para CSS
 
