@@ -18,9 +18,9 @@ duração-transição: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `duração-transição`
-- `duracao-transicao`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `duração-transição`;
+- `duracao-transicao`.
 
 # Tradução para CSS
 
