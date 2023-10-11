@@ -1,4 +1,4 @@
-O modificador FolEs `deslocar-pontuação` especifica **se um sinal de pontuação** deve ficar **no início ou no final de uma linha de texto**. A pontuação deslocada pode ser colocada fora da caixa de linha
+O modificador FolEs `deslocar-pontuação` especifica **se um sinal de pontuação** deve ficar **no início ou no final de uma linha de texto**. A pontuação deslocada pode ser colocada fora da caixa de linha.
 
 
 # Sintaxe
@@ -21,9 +21,9 @@ deslocar-pontuação: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `deslocar-pontuação`
-- `deslocar-pontuacao`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `deslocar-pontuação`;
+- `deslocar-pontuacao`.
 
 # Tradução para CSS
 
