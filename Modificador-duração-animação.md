@@ -20,9 +20,9 @@ duração-animação: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `duração-animação`
-- `duracao-animacao`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `duração-animação`;
+- `duracao-animacao`.
 
 # Tradução para CSS
 
