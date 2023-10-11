@@ -1,8 +1,8 @@
 O modificador FolEs `direção` define **a direção do texto**, das **colunas de uma tabela** ou de um **conteúdo vazado na direção horizontal**. 
 
-O valor `direita-esquerda` se aplica aos idiomas escritos da direita para a esquerda (como hebraico ou árabe). 
+O valor `direita-esquerda` aplica-se aos idiomas escritos da direita para a esquerda (como o hebraico ou o árabe). 
 
-Já o valor `esquerda-direita`, para aqueles escritos da esquerda para a direita (como o inglês e a maioria dos outros idiomas).
+Já o valor `esquerda-direita` aplica-se àqueles escritos da esquerda para a direita (como o inglês e a maioria dos outros idiomas).
 
 # Sintaxe
 
@@ -20,9 +20,9 @@ direção: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `direção`
-- `direcao`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `direção`;
+- `direcao`.
 
 # Tradução para CSS
 
