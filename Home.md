@@ -2,7 +2,7 @@ FolEs é uma linguagem de estilização de [documentos LMHT](https://github.com/
 
 Um exemplo de código é apresentado abaixo:
 
-```foles
+```css
 lmht {
     tamanho-fonte: 16px;
 }
@@ -10,7 +10,7 @@ lmht {
 
 O estilo aplica-se num documento LMHT como este:
 
-```lmht
+```xml
 <lmht>
     <cabeça>
     </cabeça>
@@ -24,7 +24,7 @@ Neste caso, selecionamos a estrutura `<lmht>` e aplicamos nela um modificador, `
 
 FolEs, assim como CSS e SASS, prioriza seletores mais precisos sobre seletores mais genéricos. Se modificarmos o primeiro exemplo para:
 
-```foles
+```css
 lmht {
     tamanho-fonte: 16px;
 }
@@ -36,7 +36,7 @@ lmht {
 
 E nosso documento LMHT para:
 
-```lmht
+```xml
 <lmht>
     <cabeça>
     </cabeça>
