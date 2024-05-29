@@ -23,9 +23,9 @@ espaçamento-coluna: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `espaçamento-coluna`
-- `espacamento-coluna`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `espaçamento-coluna`;
+- `espacamento-coluna`.
 
 # Tradução para CSS
 
