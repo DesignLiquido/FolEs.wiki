@@ -23,9 +23,9 @@ espaçamento-coluna-em-grade: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `espaçamento-coluna-em-grade`
-- `espacamento-coluna-em-grade`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `espaçamento-coluna-em-grade`;
+- `espacamento-coluna-em-grade`.
 
 
 # Tradução para CSS
