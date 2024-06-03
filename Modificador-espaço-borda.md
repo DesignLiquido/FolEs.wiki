@@ -21,9 +21,9 @@ espaço-borda: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `espaço-borda`
-- `espaco-borda`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `espaço-borda`;
+- `espaco-borda`.
 
 # Tradução para CSS
 
