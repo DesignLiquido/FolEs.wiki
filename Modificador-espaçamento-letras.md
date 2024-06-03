@@ -1,6 +1,6 @@
 O modificador FolEs `espaçamento-letras` define o comportamento do **espaçamento horizontal entre os caracteres** de um texto. Esse valor é adicionado ao espaçamento natural entre os caracteres durante a renderização do texto. 
 
-Valores **positivos** de fazem com que os caracteres se **espalhem** mais, enquanto valores **negativos aproximam** os caracteres.
+Valores **positivos** fazem com que os caracteres  **espalhem-se** mais, enquanto valores **negativos aproximam** os caracteres.
 
 # Sintaxe
 
@@ -23,9 +23,9 @@ espaçamento-letras: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `espaçamento-letras`
-- `espacamento-letras`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `espaçamento-letras`;
+- `espacamento-letras`.
 
 # Tradução para CSS
 
