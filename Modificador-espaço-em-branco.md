@@ -1,4 +1,4 @@
-O modificador FolEs `espaço-em-branco` define como [o espaço em branco](https://developer.mozilla.org/en-US/docs/Glossary/Whitespace) dentro de um elemento é tratado.
+O modificador FolEs `espaço-em-branco` define como o [espaço em branco](https://developer.mozilla.org/en-US/docs/Glossary/Whitespace) dentro de um elemento é tratado.
 
 # Sintaxe
 
@@ -21,9 +21,9 @@ espaço-em-branco: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `espaço-em-branco`
-- `espaço-em-branco`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `espaço-em-branco`;
+- `espaço-em-branco`.
 
 # Tradução para CSS
 
