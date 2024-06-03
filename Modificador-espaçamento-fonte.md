@@ -18,9 +18,9 @@ espaçamento-fonte: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `espaçamento-fonte`
-- `espacamento-fonte`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `espaçamento-fonte`;
+- `espacamento-fonte`.
 
 # Tradução para CSS
 
