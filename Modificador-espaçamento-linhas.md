@@ -22,9 +22,9 @@ espaçamento-linhas: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `espaçamento-linhas`
-- `espacamento-linhas`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `espaçamento-linhas`;
+- `espacamento-linhas`.
 
 
 # Tradução para CSS
