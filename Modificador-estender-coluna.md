@@ -1,4 +1,4 @@
-O modificador FolEs `estender-coluna` possibilita que um elemento se estenda por todas as colunas quando seu valor é definido como `todas`.
+O modificador FolEs `estender-coluna` possibilita que um elemento estenda-se por todas as colunas quando seu valor é definido como `todas`.
 
 # Sintaxe
 
