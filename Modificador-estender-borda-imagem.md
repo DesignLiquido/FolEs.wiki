@@ -1,6 +1,6 @@
 O modificador FolEs `estender-borda-imagem` define a distância pela qual [a imagem da borda](https://developer.mozilla.org/en-US/docs/Web/CSS/border-image) de um elemento é definida de sua caixa de borda.
 
-As partes da imagem da borda que são renderizadas fora da caixa do elemento não acionam barras de rolagem vazadas e não capturam eventos do mouse.
+As partes da imagem da borda renderizadas fora da caixa do elemento não acionam barras de rolagem vazadas e não capturam eventos do mouse.
 
 # Sintaxe
 
