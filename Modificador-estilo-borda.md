@@ -16,7 +16,7 @@ estilo-borda: embutido;
 estilo-borda: saltado;
 
 /* superior e inferior | esquerda e direita */
-estilo-borda: pontilhado solido;
+estilo-borda: pontilhado sólido;
 
 /* superior | esquerda e direita | inferior */
 estilo-borda: escondido duplicado tracejado;
@@ -33,7 +33,7 @@ estilo-borda: desarmar;
 
 ```
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`estilo-borda-superior`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-superior);
 * [`estilo-borda-esquerda`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-esquerda);
