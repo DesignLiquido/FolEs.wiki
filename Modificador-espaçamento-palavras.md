@@ -20,9 +20,9 @@ espaçamento-palavras: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `espaçamento-palavras`
-- `espacamento-palavras`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `espaçamento-palavras`;
+- `espacamento-palavras`.
 
 # Tradução para CSS
 
