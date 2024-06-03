@@ -1,4 +1,4 @@
-O modificador FolEs `estilo-início-borda-em-linha` define **o estilo do início da borda alinhada de um elemento**, que mapeia para um estilo de borda física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto.
+O modificador FolEs `estilo-início-borda-em-linha` define **o estilo do início da borda alinhada de um elemento**, que mapeia para um estilo de borda física com base no modo de escrita do elemento, na direcionalidade e orientação do texto.
 
 # Sintaxe
 
@@ -25,9 +25,9 @@ estilo-início-borda-em-linha: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `estilo-início-borda-em-linha`
-- `estilo-inicio-borda-em-linha`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `estilo-início-borda-em-linha`;
+- `estilo-inicio-borda-em-linha`.
 
 # Tradução para CSS
 
