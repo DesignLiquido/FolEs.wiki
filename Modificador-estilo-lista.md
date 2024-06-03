@@ -1,4 +1,4 @@
-O modificador FolEs `estilo-lista` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que  permite que você defina todas as propriedades de estilo de lista de uma só vez.
+O modificador FolEs `estilo-lista` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) que  permite definir todas as propriedades de estilo de lista de uma só vez.
 
 # Sintaxe
 
@@ -22,11 +22,11 @@ estilo-lista: desarmar;
 
 ```
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * `estilo-lista-imagem`;
 * `estilo-lista-posição`;
-* `estilo-lista-tipo`;
+* `estilo-lista-tipo`.
 
 # Tradução para CSS
 
