@@ -1,4 +1,4 @@
-O modificador FolEs `estilo-início-borda-em-bloco` define **o estilo do início da borda do bloco de um elemento**, que mapeia para um estilo de borda física dependendo do modo de escrita do elemento, direcionalidade e orientação do texto.
+O modificador FolEs `estilo-início-borda-em-bloco` define **o estilo do início da borda do bloco de um elemento**, que mapeia para um estilo de borda física com base no modo de escrita do elemento, na direcionalidade e orientação do texto.
 
 # Sintaxe
 
@@ -25,9 +25,9 @@ estilo-início-borda-em-bloco: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `estilo-início-borda-em-bloco`
-- `estilo-inicio-borda-em-bloco`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `estilo-início-borda-em-bloco`;
+- `estilo-inicio-borda-em-bloco`.
 
 # Tradução para CSS
 
