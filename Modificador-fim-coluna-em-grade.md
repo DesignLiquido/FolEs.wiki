@@ -1,4 +1,4 @@
-O modificador FolEs `fim-coluna-em-grade` especifica **a posição final de um item dentro da coluna da grade**, contribuindo com uma linha, uma extensão ou nada (automático) para seu posicionamento na grade - especificando assim a borda final do bloco de sua área de [grade](https://developer.mozilla.org/en-US/docs/Glossary/Grid_Areas) .
+O modificador FolEs `fim-coluna-em-grade` especifica **a posição final de um item dentro da coluna da grade**, contribuindo com uma linha, uma extensão ou nada (automático) para seu posicionamento na grade – especificando, assim, a borda final do bloco de sua área de [grade](https://developer.mozilla.org/en-US/docs/Glossary/Grid_Areas).
 
 # Sintaxe
 
