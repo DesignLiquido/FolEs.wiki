@@ -1,4 +1,4 @@
-O modificador FolEs `filtro-fundo` permite aplicar **efeitos gráficos como desfoque ou mudança de cor** na área atrás de um elemento. Como se aplica a tudo atrás do elemento, para ver o efeito, você deve tornar o elemento ou seu plano de fundo, pelo menos, parcialmente transparente.
+O modificador FolEs `filtro-fundo` permite aplicar **efeitos gráficos, como desfoque ou mudança de cor,** na área atrás de um elemento. Como se aplica a tudo atrás do elemento, para visualizar o efeito, é necessário que o elemento ou o plano de fundo seja, pelo menos, parcialmente transparente.
 
 
 # Sintaxe
