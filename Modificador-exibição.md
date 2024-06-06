@@ -1,6 +1,6 @@
-O modificador FolEs `exibição` define se um elemento é tratado como sendo [em bloco ou em linha](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flow_Layout) e define também o layout usado para seus elementos filhos, como o [layout de fluxo](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flow_Layout), [grade](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) ou [flex](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout).
+O modificador FolEs `exibição` define se um elemento é tratado como sendo [em bloco ou em linha](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flow_Layout) e define também o layout usado para seus elementos-filhos, como [layout de fluxo](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flow_Layout), [grade](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout) ou [flex](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout).
 
-Formalmente, esse modificador define os tipos de exibição interna e externa de um elemento. O tipo externo define a participação de um elemento no layout de fluxo; o tipo interno define o layout dos elementos filhos. Alguns valores são totalmente definidos em suas próprias especificações individuais; por exemplo, o que acontece quando atribuído o valor `flex` é definido na especificação [CSS Flexible Box Model](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout).
+Formalmente, esse modificador define os tipos de exibição de um elemento. O tipo externo define a participação de um elemento no layout de fluxo; o tipo interno define o layout dos elementos-filhos. Alguns valores são totalmente definidos em suas próprias especificações individuais, por exemplo: é definido na especificação o que acontece quando se atribui o valor `flex`[CSS Flexible Box Model](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Flexible_Box_Layout).
 
 # Sintaxe
 
@@ -13,7 +13,7 @@ exibição: fluxo-raiz;
 exibição: tabela;
 exibição: flex;
 exibição: em-grade;
-exibição: rubí;
+exibição: rubi;
 exibição: item-lista;
 exibição: conteúdo-caixa;
 exibição: nenhuma;
@@ -29,10 +29,10 @@ exibição: célula-tabela;
 exibição: grupo-colunas-tabela;
 exibição: coluna-tabela;
 exibição: legenda-tabela;
-exibição: base-rubí;
-exibição: texto-rubí;
-exibição: base-container-rubí;
-exibição: texto-container-rubí;
+exibição: base-rubi;
+exibição: texto-rubi;
+exibição: base-container-rubi;
+exibição: texto-container-rubi;
 
 /* Valores globais */
 exibição: herdar;
@@ -44,9 +44,9 @@ exibição: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `exibição`
-- `exibicao`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `exibição`;
+- `exibicao`.
 
 # Tradução para CSS
 
