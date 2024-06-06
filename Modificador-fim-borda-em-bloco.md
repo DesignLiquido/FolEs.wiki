@@ -1,4 +1,4 @@
-O modificador FolEs `fim-borda-em-bloco` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) para definir os valores das propriedades de borda em bloco individuais em um único local na folha de estilo.
+O modificador FolEs `fim-borda-em-bloco` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) para definir os valores das propriedades individuais de borda em bloco em um único local na folha de estilo.
 
 # Sintaxe
 
