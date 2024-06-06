@@ -1,4 +1,4 @@
-O modificador FolEs `fatiar-borda-máscara` **divide em regiões** a imagem definida pela propriedade [`origem-borda-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-origem-borda-m%C3%A1scara). Essas regiões são usadas para formar os componentes da [borda da máscara](https://developer.mozilla.org/en-US/docs/Web/CSS/mask-border) de um elemento .
+O modificador FolEs `fatiar-borda-máscara` **divide em regiões** a imagem definida pela propriedade [`origem-borda-máscara`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-origem-borda-m%C3%A1scara). Essas regiões são usadas para formar os componentes da [borda da máscara](https://developer.mozilla.org/en-US/docs/Web/CSS/mask-border) de um elemento.
 
 # Sintaxe
 
