@@ -1,4 +1,4 @@
-O modificador FolEs `fim-borda-em-linha` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) para definir os valores das propriedades individuais de borda alinhada em um único local na folha de estilo.
+O modificador FolEs `fim-borda-em-linha` é uma propriedade de [atribuição abreviada](https://developer.mozilla.org/en-US/docs/Web/CSS/Shorthand_properties) para definir os valores das propriedades de borda alinhada individuais em um único local na folha de estilo.
 
 # Sintaxe
 
@@ -17,7 +17,7 @@ fim-borda-em-linha: desarmar;
 
 ```
 
-# Atribuição Abreviada
+# Atribuição abreviada
 Esta propriedade é um atalho para as seguintes propriedades FolEs:
 * [`cor-fim-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-cor-borda-em-linha);
 * [`estilo-fim-borda-em-linha`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-estilo-borda-em-linha);
