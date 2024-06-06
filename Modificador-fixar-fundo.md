@@ -1,4 +1,4 @@
-O modificador FolEs `fixar-fundo` define se **a posição de uma imagem** de plano de fundo **é fixa** na [janela de exibição](https://developer.mozilla.org/en-US/docs/Glossary/Viewport) ou se a imagem **deve rolar** com o bloco em que está contida.
+O modificador FolEs `fixar-fundo` define se **a posição de uma imagem** de plano de fundo **é fixa** na [janela de exibição](https://developer.mozilla.org/en-US/docs/Glossary/Viewport), ou se a imagem **deve rolar** com o bloco em que está contida.
 
 # Sintaxe
 
