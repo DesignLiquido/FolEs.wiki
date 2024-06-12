@@ -19,9 +19,9 @@ flex-direção: desarmar;
 ```
 
 # Propriedade FolEs
-Há duas nomenclaturas válidas para referenciar este modificador, sendo elas:
-- `flex-direção`
-- `flex-direcao`
+Há duas nomenclaturas válidas para referenciar este modificador:
+- `flex-direção`;
+- `flex-direcao`.
 
 # Tradução para CSS
 
