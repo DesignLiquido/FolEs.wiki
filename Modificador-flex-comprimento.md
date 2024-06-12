@@ -1,4 +1,4 @@
-O modificador FolEs `flex-comprimento` define **o tamanho inicial de um item flexível**. Ele define também o tamanho da caixa de conteúdo, a menos que esse seja definido com a propriedade [`tamanho-caixa`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-caixa).
+O modificador FolEs `flex-comprimento` define **o tamanho inicial de um item flexível**. Ele define também o tamanho da caixa de conteúdo, a menos que este seja definido com a propriedade [`tamanho-caixa`](https://github.com/DesignLiquido/FolEs/wiki/Modificador-tamanho-caixa).
 
 # Sintaxe
 
